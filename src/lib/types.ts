@@ -50,8 +50,14 @@ export interface SourceStatus {
   name: string;
   category: Category;
   ok: boolean;
-  /** Items returned by this source in the latest run. */
+  /** Raw items returned by this source in the latest run (before retention/cap). */
   fetchedCount: number;
+  /** Items from this source actually stored in items.json after retention and the per-source cap. */
+  keptCount: number;
+  /** publishedAt of the newest stored item from this source. */
+  newestPublishedAt?: string;
+  /** ok, but nothing stored or the newest item is older than 14 days — the source may be silently broken. */
+  stale?: boolean;
   error?: string;
   lastSuccessAt?: string;
 }
