@@ -1,6 +1,7 @@
 import { createHash, randomUUID } from "node:crypto";
 import { mkdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
+import { isDeepStrictEqual } from "node:util";
 import { load } from "cheerio/slim";
 
 import { SOURCES, type SourceConfig } from "@/config/sources";
@@ -8,19 +9,28 @@ import type { FeedData, FeedItem, SourceStatus } from "@/lib/types";
 
 const DATA_PATH = resolve("data/items.json");
 const TIMEOUT_MS = 20_000;
-const RETENTION_MS = 30 * 24 * 60 * 60 * 1_000;
+const DAY_MS = 24 * 60 * 60 * 1_000;
+const RETENTION_MS = 30 * DAY_MS;
+const STALE_AFTER_MS = 14 * DAY_MS;
+const MAX_PUBLICATION_AGE_MS = 365 * DAY_MS;
+const MAX_ITEMS_PER_SOURCE = 30;
 const USER_AGENT = "Mozilla/5.0 (compatible; feed-collector/1.0)";
 
 type DraftItem = {
   title?: string;
   url?: string;
-  publishedAt?: string;
+  publicationDates?: (string | undefined)[];
   excerpt?: string;
   author?: string;
   meta?: FeedItem["meta"];
 };
 
-type Collection = { status: SourceStatus; items: FeedItem[] };
+type FetchStatus = Omit<SourceStatus, "keptCount" | "newestPublishedAt" | "stale">;
+type Collection = { status: FetchStatus; items: FeedItem[] };
+
+function cleanWhitespace(value = ""): string {
+  return value.replace(/\s+/g, " ").trim();
+}
 
 function plainText(value = ""): string {
   if (/[<&]/.test(value)) {
@@ -30,7 +40,7 @@ function plainText(value = ""): string {
     $("p, div, li, blockquote, h1, h2, h3, h4, h5, h6").append(" ");
     value = $.root().text();
   }
-  return value.replace(/\s+/g, " ").trim();
+  return cleanWhitespace(value);
 }
 
 function canonicalUrl(value: string | undefined, base: string): string | undefined {
@@ -52,18 +62,28 @@ function canonicalUrl(value: string | undefined, base: string): string | undefin
   return `${url.origin}${url.pathname.replace(/\/+$/, "")}${url.search}`;
 }
 
-function isoDate(value: string | undefined, sourceId: string): string | undefined {
-  if (!value?.trim()) return undefined;
-  let date = value.trim();
-  if (/^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?$/.test(date)) {
-    // AI Times publishes local Korean timestamps without an offset.
-    const offset = sourceId === "aitimes" ? "+09:00" : "Z";
-    date = `${date.replace(" ", "T")}${offset}`;
-  } else if (/^[a-z]{3,9} \d{1,2}, \d{4}$/i.test(date)) {
-    date += " UTC";
+function isoDate(value: string | undefined, offset: "Z" | "+09:00", now: number): string | undefined {
+  const input = cleanWhitespace(value);
+  if (!input) return undefined;
+
+  const iso = /^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?)\s*(Z|[+-]\d{2}(?::?\d{2})?)?)?$/i.exec(input);
+  let zoned: string;
+  if (iso) {
+    const [, day, time = "00:00:00", zone = offset] = iso;
+    const fullZone = zone.length === 3 ? `${zone}:00` : zone;
+    zoned = `${day}T${time}${fullZone}`;
+  } else {
+    const legacy = input.replace(/\s*\([^()]*\)$/, "").replace(/\bKST\b/gi, "GMT+09:00");
+    const hasZone = /\b(?:Z|UT|UTC|GMT|[ECMP][SD]T)\b|\dZ\b|:\d{2}(?:\.\d+)?\s*(?:[AP]M\s*)?[+-]\d{2}(?::?\d{2})?(?:\s|$)/i.test(legacy);
+    zoned = hasZone ? legacy : `${legacy} ${offset === "Z" ? "GMT" : "GMT+09:00"}`;
   }
-  const milliseconds = Date.parse(date);
-  return Number.isFinite(milliseconds) ? new Date(milliseconds).toISOString() : undefined;
+
+  const milliseconds = Date.parse(zoned);
+  if (!Number.isFinite(milliseconds) || milliseconds < now - MAX_PUBLICATION_AGE_MS ||
+      milliseconds > now + DAY_MS) {
+    return undefined;
+  }
+  return new Date(milliseconds).toISOString();
 }
 
 function isSnapshot(sourceId: string): boolean {
@@ -72,9 +92,12 @@ function isSnapshot(sourceId: string): boolean {
 
 function keywordPattern(keywords: string[] | undefined): RegExp | undefined {
   if (!keywords?.length) return undefined;
-  const terms = keywords.map((term) => {
+  const terms = keywords.map((keyword) => {
+    const term = keyword.toLowerCase();
+    if (term === "ai") return "\\b(?:gen)?ais?\\b";
+    if (term === "gpt" || term === "llm") return term;
     const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    return /^[a-z]{1,4}$/i.test(term) ? `\\b${escaped}\\b` : escaped;
+    return /^[a-z]{1,4}$/.test(term) ? `\\b${escaped}\\b` : escaped;
   });
   return new RegExp(terms.join("|"), "i");
 }
@@ -113,9 +136,9 @@ function parseFeed(body: string): DraftItem[] {
       }).first();
       const id = text("id").trim();
       return {
-        title: content("title"),
+        title: text("title"),
         url: alternate.attr("href") || (/^https?:\/\//i.test(id) ? id : undefined),
-        publishedAt: text("published") || text("updated"),
+        publicationDates: [text("published") || text("updated")],
         excerpt: content("summary") || content("content"),
         author: author.children().filter((_, node) => localName(node.name) === "name").first().text(),
       };
@@ -128,7 +151,7 @@ function parseFeed(body: string): DraftItem[] {
       url: text("link") || (
         guid.attr("isPermaLink") !== "false" && /^https?:\/\//i.test(permalink) ? permalink : undefined
       ),
-      publishedAt: text("pubDate") || text("dc:date"),
+      publicationDates: [text("pubDate") || text("dc:date")],
       excerpt: text("description") || text("content:encoded"),
       author: text("dc:creator") || author.text(),
     };
@@ -161,7 +184,11 @@ function parseHuggingFace(body: string, sourceId: string): DraftItem[] {
       return {
         title: stringField(row?.title) ?? stringField(paper?.title),
         url: id ? `https://huggingface.co/papers/${id}` : undefined,
-        publishedAt: stringField(paper?.publishedAt) ?? stringField(row?.publishedAt),
+        publicationDates: [
+          stringField(paper?.submittedOnDailyAt),
+          stringField(row?.publishedAt),
+          stringField(paper?.publishedAt),
+        ],
         excerpt: stringField(row?.summary) ?? stringField(paper?.summary),
         meta: { upvotes: numberField(paper?.upvotes) },
       };
@@ -199,20 +226,8 @@ function parsePage(body: string, sourceId: string): DraftItem[] {
         return {
           title: link.find("h2, h3").first().text() || link.text(),
           url: link.attr("href"),
-          publishedAt: time.attr("datetime") || time.text(),
+          publicationDates: [time.attr("datetime") || time.text()],
           excerpt: link.find("p").first().text() || card.find("p").first().text(),
-        };
-      }).get();
-
-    case "meta-ai":
-      // The listing uses divs for cards and dates, so scope selectors to each card.
-      return $("._8xiz").map((_, node) => {
-        const card = $(node);
-        return {
-          title: card.find("._8wpz h4").first().text(),
-          url: card.find('a[href^="/blog/"], a[href^="https://ai.meta.com/blog/"]').first().attr("href"),
-          publishedAt: card.find("._8xkq").first().text(),
-          excerpt: card.find("._8xit p").first().text(),
         };
       }).get();
 
@@ -228,7 +243,7 @@ function parsePage(body: string, sourceId: string): DraftItem[] {
           meta: {
             stars: starCount(card.find('a[href$="/stargazers"]').first().text()),
             starsToday: starCount(card.find(".float-sm-right").first().text()),
-            language: plainText(card.find('[itemprop="programmingLanguage"]').first().text()) || undefined,
+            language: cleanWhitespace(card.find('[itemprop="programmingLanguage"]').first().text()) || undefined,
           },
         };
       }).get();
@@ -254,12 +269,17 @@ function normalizeItems(
 ): FeedItem[] {
   const filter = keywordPattern(source.keywordFilter);
   const items = new Map<string, FeedItem>();
+  const snapshot = isSnapshot(source.id);
+  const offset = source.category === "korean" ? "+09:00" : "Z";
+  const nowMs = Date.parse(now);
   let validCount = 0;
 
   for (const draft of drafts) {
     const url = canonicalUrl(draft.url, baseUrl);
-    const title = plainText(draft.title);
-    const publishedAt = isSnapshot(source.id) ? now : isoDate(draft.publishedAt, source.id);
+    const title = cleanWhitespace(draft.title);
+    const publishedAt = snapshot ? now : draft.publicationDates
+      ?.map((date) => isoDate(date, offset, nowMs))
+      .find((date) => date !== undefined);
     if (!url || !title || !publishedAt) continue;
 
     validCount++;
@@ -279,7 +299,7 @@ function normalizeItems(
       publishedAt,
       collectedAt: now,
       excerpt: excerpt.slice(0, 300).replace(/[\uD800-\uDBFF]$/, "").trimEnd() || undefined,
-      author: plainText(draft.author) || undefined,
+      author: cleanWhitespace(draft.author) || undefined,
       meta: draft.meta,
     });
   }
@@ -287,7 +307,10 @@ function normalizeItems(
   if (validCount === 0 && (drafts.length > 0 || source.kind === "html")) {
     throw new Error("No entries with usable titles, links and dates");
   }
-  return Array.from(items.values()).slice(0, source.limit);
+  if (!drafts.length && !filter) {
+    throw new Error("Source returned no entries");
+  }
+  return Array.from(items.values());
 }
 
 function errorMessage(error: unknown): string {
@@ -303,18 +326,20 @@ async function collectSource(
 ): Promise<Collection> {
   const { id, name, category } = source;
   const signal = AbortSignal.timeout(TIMEOUT_MS);
+  let fetchedCount = 0;
 
   try {
     const response = await fetch(source.url, { signal, headers: { "User-Agent": USER_AGENT } });
     if (!response.ok) throw new Error(`HTTP ${response.status} ${response.statusText}`);
 
     const drafts = parseSource(source, await response.text());
+    fetchedCount = drafts.length;
     const items = normalizeItems(drafts, source, response.url || source.url, now);
-    return { status: { id, name, category, ok: true, fetchedCount: items.length, lastSuccessAt: now }, items };
+    return { status: { id, name, category, ok: true, fetchedCount, lastSuccessAt: now }, items };
   } catch (error) {
     return {
       status: {
-        id, name, category, ok: false, fetchedCount: 0,
+        id, name, category, ok: false, fetchedCount,
         error: signal.aborted ? "Request timed out after 20s" : errorMessage(error),
         lastSuccessAt: previous?.lastSuccessAt,
       },
@@ -352,10 +377,58 @@ function mergeItems(previous: FeedItem[], collections: Collection[], now: string
     }
   }
 
-  const cutoff = Date.parse(now) - RETENTION_MS;
-  return Array.from(items.values())
-    .filter((item) => Date.parse(item.publishedAt) >= cutoff)
-    .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+  const nowMs = Date.parse(now);
+  const cutoff = nowMs - RETENTION_MS;
+  const isCurrentSnapshot = (item: FeedItem) => isSnapshot(item.sourceId) && seen.has(item.id);
+  const newestFirst = (a: FeedItem, b: FeedItem) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
+  const eligible = Array.from(items.values())
+    .filter((item) => {
+      const publishedAt = Date.parse(item.publishedAt);
+      return publishedAt <= nowMs + DAY_MS && (isCurrentSnapshot(item) || publishedAt >= cutoff);
+    })
+    .sort((a, b) => Number(isCurrentSnapshot(b)) - Number(isCurrentSnapshot(a)) || newestFirst(a, b));
+  const counts = new Map<string, number>();
+  const retained = eligible.filter(({ sourceId }) => {
+    const count = counts.get(sourceId) ?? 0;
+    if (count >= MAX_ITEMS_PER_SOURCE) return false;
+    counts.set(sourceId, count + 1);
+    return true;
+  });
+  return retained.sort(newestFirst);
+}
+
+function buildStatuses(collections: Collection[], items: FeedItem[], now: string): SourceStatus[] {
+  const retained = new Map<string, { count: number; newestPublishedAt: string }>();
+  for (const { sourceId, publishedAt } of items) {
+    const source = retained.get(sourceId);
+    if (source) source.count++;
+    else retained.set(sourceId, { count: 1, newestPublishedAt: publishedAt });
+  }
+
+  const cutoff = Date.parse(now) - STALE_AFTER_MS;
+  return collections.map(({ status }) => {
+    const source = retained.get(status.id);
+    return {
+      ...status,
+      keptCount: source?.count ?? 0,
+      newestPublishedAt: source?.newestPublishedAt,
+      stale: status.ok && (!source || Date.parse(source.newestPublishedAt) < cutoff),
+    };
+  });
+}
+
+function hasChanges(data: FeedData, previous: FeedData | undefined): boolean {
+  // Write once to populate the status fields when upgrading an existing file.
+  if (!previous || previous.sources.some(({ keptCount }) => typeof keptCount !== "number")) return true;
+
+  const coreItems = ({ items }: FeedData) => new Map(items.map(({ id, title, url, publishedAt, excerpt, summary }) =>
+    [id, { title, url, publishedAt, excerpt, summary }],
+  ));
+  const sourceHealth = ({ sources }: FeedData) => new Map(sources.map(({ id, ok, stale }) =>
+    [id, { ok, stale: stale ?? false }],
+  ));
+  return !isDeepStrictEqual(coreItems(data), coreItems(previous)) ||
+    !isDeepStrictEqual(sourceHealth(data), sourceHealth(previous));
 }
 
 async function writeData(data: FeedData): Promise<void> {
@@ -378,16 +451,27 @@ async function main(): Promise<void> {
   const collections = await Promise.all(enabledSources.map((source) =>
     collectSource(source, generatedAt, previousStatuses.get(source.id)),
   ));
-  const sources = collections.map(({ status }) => status);
+  const items = mergeItems(previous?.items ?? [], collections, generatedAt);
+  const sources = buildStatuses(collections, items, generatedAt);
 
   for (const status of sources) {
     const description = status.ok ? "ok" : `fail (${status.error})`;
-    console.log(`${status.id} ${description} · ${status.fetchedCount} items`);
+    const line = `${status.id} ${description} · 원본 ${status.fetchedCount}건 · 저장 ${status.keptCount}건`;
+    if (status.stale) {
+      const detail = status.newestPublishedAt ? "최신 글이 14일보다 오래됨" : "저장된 글 없음";
+      console.warn(`${line} · 경고 (${detail})`);
+    } else {
+      console.log(line);
+    }
   }
 
-  const items = mergeItems(previous?.items ?? [], collections, generatedAt);
-  await writeData({ generatedAt, items, sources });
-  console.log(`Saved ${items.length} items to data/items.json`);
+  const data = { generatedAt, items, sources };
+  if (hasChanges(data, previous)) {
+    await writeData(data);
+    console.log(`Saved ${items.length} items to data/items.json`);
+  } else {
+    console.log("변경 없음");
+  }
   if (sources.length > 0 && sources.every((status) => !status.ok)) process.exitCode = 1;
 }
 
