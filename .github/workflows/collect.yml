@@ -82,9 +82,9 @@ jobs:
         env:
           PAGES_BASE_PATH: /ai-radar
 
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: out
 
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@v4
