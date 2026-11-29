@@ -41,7 +41,7 @@ export const ItemRow = memo(function ItemRow({
         <span
           aria-hidden
           className={
-            isRead ? "size-1.5 shrink-0 rounded-full border border-faint" : "size-1.5 shrink-0 rounded-full bg-accent shadow-glow"
+            isRead ? "size-1.5 shrink-0 rounded-full border border-rule" : "size-1.5 shrink-0 rounded-full bg-accent shadow-glow"
           }
         />
         <span className={`min-w-0 truncate ${isRead ? "text-muted" : "text-accent-ink"}`}>{item.sourceName}</span>
@@ -88,7 +88,9 @@ export const ItemRow = memo(function ItemRow({
         aria-label={isBookmarked ? "북마크 해제" : "북마크에 추가"}
         title={isBookmarked ? "북마크 해제" : "북마크에 추가"}
         className={`absolute top-2 right-2 z-10 grid size-8 place-items-center rounded-md transition-colors hover:bg-raised ${
-          isBookmarked ? "text-accent" : "text-faint opacity-100 hover:text-fg lg:opacity-0 lg:group-hover:opacity-100 lg:focus-visible:opacity-100"
+          isBookmarked
+            ? "text-accent"
+            : "text-faint hover:text-fg can-hover:opacity-0 can-hover:group-hover:opacity-100 can-hover:group-focus-within:opacity-100"
         }`}
       >
         <BookmarkIcon filled={isBookmarked} />

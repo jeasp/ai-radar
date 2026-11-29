@@ -82,12 +82,15 @@ export function Header({
         </div>
 
         <div className="order-last w-full lg:order-none lg:ml-auto lg:w-auto lg:max-w-md lg:flex-1">
-          <label className="flex h-9 items-center gap-2 rounded-md border border-line-strong bg-bg px-2.5 transition-colors focus-within:border-accent">
-            <span aria-hidden className="font-mono text-sm text-accent">
-              &gt;
-            </span>
-            <span className="sr-only">모든 분류에서 검색</span>
+          <div className="flex h-9 items-center gap-2 rounded-md border border-line-strong bg-bg px-2.5 transition-colors focus-within:border-accent">
+            <label htmlFor="radar-search" className="flex shrink-0 cursor-text items-center">
+              <span aria-hidden className="font-mono text-sm text-accent">
+                &gt;
+              </span>
+              <span className="sr-only">모든 분류에서 검색</span>
+            </label>
             <input
+              id="radar-search"
               ref={inputRef}
               type="search"
               value={query}
@@ -103,11 +106,17 @@ export function Header({
               spellCheck={false}
               className="min-w-0 flex-1 bg-transparent text-sm text-fg placeholder:text-faint focus:outline-none [&::-webkit-search-cancel-button]:hidden"
             />
+            {/* Outside the label so they do not join the input's accessible name. */}
+            <output htmlFor="radar-search" aria-live="polite" className="shrink-0 font-mono text-[11px] text-accent-ink empty:hidden">
+              {searching && (
+                <>
+                  <span className="sr-only">검색 결과 </span>
+                  {matchCount}건
+                </>
+              )}
+            </output>
             {searching ? (
               <>
-                <output aria-live="polite" className="shrink-0 font-mono text-[11px] text-accent-ink">
-                  {matchCount}건
-                </output>
                 <button
                   type="button"
                   onClick={() => {
@@ -123,7 +132,7 @@ export function Header({
             ) : (
               <kbd className="hidden shrink-0 rounded-sm border border-line px-1 font-mono text-[10px] text-faint sm:block">/</kbd>
             )}
-          </label>
+          </div>
         </div>
 
         <div className="ml-auto flex shrink-0 items-center gap-1 lg:ml-0">

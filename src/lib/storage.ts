@@ -172,3 +172,23 @@ function currentMinute() {
 export function useNow(): number | null {
   return useSyncExternalStore(subscribeMinute, currentMinute, () => null);
 }
+
+/* ---------- layout ---------- */
+
+/** Matches Tailwind's `lg` breakpoint: 4 columns at and above it, tabs below. */
+const DESKTOP_QUERY = "(min-width: 1024px)";
+
+function subscribeDesktop(cb: () => void) {
+  const m = window.matchMedia(DESKTOP_QUERY);
+  m.addEventListener("change", cb);
+  return () => m.removeEventListener("change", cb);
+}
+
+/** true at lg and above, false below, null during prerender/hydration. */
+export function useIsDesktop(): boolean | null {
+  return useSyncExternalStore(
+    subscribeDesktop,
+    () => window.matchMedia(DESKTOP_QUERY).matches,
+    () => null,
+  );
+}

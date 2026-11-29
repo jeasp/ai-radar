@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Hover-only affordances apply only where a real hover exists (not touch). */
+@custom-variant can-hover (@media (hover: hover) and (pointer: fine));
+
 /*
  * Theme tokens. Dark ("phosphor scope") is the default; light is a pale
  * instrument-chart paper with the same green ink, darkened for contrast.
@@ -14,13 +17,16 @@
   --line: #17251c;
   --line-strong: #24392b;
   --fg: #dbe8df;
-  --muted: #7d9585;
-  --faint: #4b5f51;
+  /* Both text tones stay >= 4.5:1 on bg, surface and raised. */
+  --muted: #8aa192;
+  --faint: #7a9283;
+  --rule: #3a4b3f;
   --accent: #3df58f;
   --accent-ink: #9ff9c6;
   --accent-soft: rgb(61 245 143 / 0.1);
   --on-accent: #02140a;
   --danger: #ff6b5e;
+  --warn: #e8b04a;
   --scan: rgb(61 245 143 / 0.035);
   --glow: 0 0 6px rgb(61 245 143 / 0.7);
 }
@@ -33,13 +39,15 @@
   --line: #cfd9cb;
   --line-strong: #b5c4b1;
   --fg: #0e1a12;
-  --muted: #4f6255;
-  --faint: #8a9b8e;
+  --muted: #4a5c50;
+  --faint: #566a5c;
+  --rule: #a7b6a3;
   --accent: #067a3f;
   --accent-ink: #05612f;
   --accent-soft: rgb(6 122 63 / 0.09);
   --on-accent: #f5f8f2;
   --danger: #b8322a;
+  --warn: #8a5a00;
   --scan: rgb(6 122 63 / 0.05);
   --glow: none;
 }
@@ -53,11 +61,13 @@
   --color-fg: var(--fg);
   --color-muted: var(--muted);
   --color-faint: var(--faint);
+  --color-rule: var(--rule);
   --color-accent: var(--accent);
   --color-accent-ink: var(--accent-ink);
   --color-accent-soft: var(--accent-soft);
   --color-on-accent: var(--on-accent);
   --color-danger: var(--danger);
+  --color-warn: var(--warn);
 
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
     "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
@@ -88,6 +98,12 @@ body {
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+
+/* Theme toggle: the icon follows html[data-theme] in CSS, so it is right before JS loads. */
+[data-theme="light"] .when-dark,
+:root:not([data-theme="light"]) .when-light {
+  display: none;
 }
 
 /* Thin, quiet scrollbars for the per-column scrollers. */

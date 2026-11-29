@@ -2,10 +2,10 @@
 
 import { useCallback, useDeferredValue, useMemo, useState } from "react";
 import type { Category, FeedData, FeedItem } from "@/lib/types";
-import { bookmarkStore, readStore, useMounted, useNow, useStore } from "@/lib/storage";
+import { bookmarkStore, readStore, useIsDesktop, useMounted, useNow, useStore } from "@/lib/storage";
 import { matches, toTerms } from "@/lib/format";
 import { BookmarkView } from "@/components/BookmarkView";
-import { CategoryColumn } from "@/components/CategoryColumn";
+import { CategoryColumn, PAGE_SIZE } from "@/components/CategoryColumn";
 import { CategoryTabs } from "@/components/CategoryTabs";
 import { Header, type View } from "@/components/Header";
 import { SourceFooter } from "@/components/SourceFooter";
@@ -30,6 +30,11 @@ export function Dashboard({ data, isSample }: { data: FeedData; isSample: boolea
   const bookmarks = useStore(bookmarkStore);
   const mounted = useMounted();
   const now = useNow();
+  const isDesktop = useIsDesktop();
+
+  // Per-column render limit ("더 보기"). Tied to the query it was raised for, so
+  // a new search starts every column back at one page without an effect.
+  const [paging, setPaging] = useState<{ query: string; limits: Partial<Record<Category, number>> }>({ query: "", limits: {} });
 
   const deferredQuery = useDeferredValue(query);
   const terms = useMemo(() => toTerms(deferredQuery), [deferredQuery]);
@@ -88,6 +93,27 @@ export function Dashboard({ data, isSample }: { data: FeedData; isSample: boolea
     });
   }, []);
 
+  const limitFor = (c: Category) => (paging.query === deferredQuery ? (paging.limits[c] ?? PAGE_SIZE) : PAGE_SIZE);
+  const showMore = useCallback(
+    (c: Category) =>
+      setPaging((prev) => {
+        const limits = prev.query === deferredQuery ? prev.limits : {};
+        return { query: deferredQuery, limits: { ...limits, [c]: (limits[c] ?? PAGE_SIZE) + PAGE_SIZE } };
+      }),
+    [deferredQuery],
+  );
+
+  // Mobile: the page itself scrolls, so a new tab starts at the top of its panel
+  // (the sticky header + tabs sit at scrollY 0).
+  const changeTab = useCallback((c: Category) => {
+    setTab(c);
+    try {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    } catch {
+      window.scrollTo(0, 0);
+    }
+  }, []);
+
   const counts = useMemo(
     () => Object.fromEntries(CATEGORIES.map((c) => [c, filtered[c].length])) as Record<Category, number>,
     [filtered],
@@ -109,7 +135,7 @@ export function Dashboard({ data, isSample }: { data: FeedData; isSample: boolea
           bookmarkCount={bookmarkItems.length}
           mounted={mounted}
         />
-        {view === "feed" && <CategoryTabs categories={CATEGORIES} active={tab} counts={counts} onChange={setTab} />}
+        {view === "feed" && <CategoryTabs categories={CATEGORIES} active={tab} counts={counts} onChange={changeTab} />}
       </div>
 
       <main className="flex flex-1 flex-col lg:min-h-0">
@@ -121,6 +147,7 @@ export function Dashboard({ data, isSample }: { data: FeedData; isSample: boolea
                 category={c}
                 items={filtered[c]}
                 total={grouped[c].length}
+                limit={limitFor(c)}
                 searching={searching}
                 query={deferredQuery.trim()}
                 read={read}
@@ -128,9 +155,11 @@ export function Dashboard({ data, isSample }: { data: FeedData; isSample: boolea
                 mounted={mounted}
                 now={now}
                 active={tab === c}
+                asTabPanel={isDesktop === false}
                 onOpen={openItem}
                 onToggleBookmark={toggleBookmark}
                 onMarkAllRead={markRead}
+                onShowMore={showMore}
               />
             ))}
           </div>
@@ -149,7 +178,7 @@ export function Dashboard({ data, isSample }: { data: FeedData; isSample: boolea
         )}
       </main>
 
-      <SourceFooter sources={data.sources} now={now} />
+      <SourceFooter sources={data.sources} items={data.items} now={now} />
     </div>
   );
 }
