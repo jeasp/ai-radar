@@ -1,26 +1,126 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * Theme tokens. Dark ("phosphor scope") is the default; light is a pale
+ * instrument-chart paper with the same green ink, darkened for contrast.
+ * Components only ever use the Tailwind colors mapped in @theme below.
+ */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #050806;
+  --surface: #09100c;
+  --raised: #0f1913;
+  --line: #17251c;
+  --line-strong: #24392b;
+  --fg: #dbe8df;
+  --muted: #7d9585;
+  --faint: #4b5f51;
+  --accent: #3df58f;
+  --accent-ink: #9ff9c6;
+  --accent-soft: rgb(61 245 143 / 0.1);
+  --on-accent: #02140a;
+  --danger: #ff6b5e;
+  --scan: rgb(61 245 143 / 0.035);
+  --glow: 0 0 6px rgb(61 245 143 / 0.7);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #e9eee6;
+  --surface: #f5f8f2;
+  --raised: #e2e9df;
+  --line: #cfd9cb;
+  --line-strong: #b5c4b1;
+  --fg: #0e1a12;
+  --muted: #4f6255;
+  --faint: #8a9b8e;
+  --accent: #067a3f;
+  --accent-ink: #05612f;
+  --accent-soft: rgb(6 122 63 / 0.09);
+  --on-accent: #f5f8f2;
+  --danger: #b8322a;
+  --scan: rgb(6 122 63 / 0.05);
+  --glow: none;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-danger: var(--danger);
+
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+    "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, "SFMono-Regular", Menlo, Consolas, "Pretendard Variable",
+    monospace;
+
+  --shadow-glow: var(--glow);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss06";
+  word-break: keep-all;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Thin, quiet scrollbars for the per-column scrollers. */
+.scroll-quiet {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+/* Header texture: faint horizontal scanlines. */
+.scanlines {
+  background-image: repeating-linear-gradient(to bottom, transparent 0 2px, var(--scan) 2px 3px);
+}
+
+/* The radar sweep in the logo: one slow rotation, the page's only ambient motion. */
+.radar-sweep {
+  background: conic-gradient(from 0deg, transparent 0 290deg, color-mix(in srgb, var(--accent) 55%, transparent) 360deg);
+  animation: radar-spin 6s linear infinite;
+}
+
+@keyframes radar-spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .radar-sweep {
+    animation: none;
+    transform: rotate(40deg);
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
 }

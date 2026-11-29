@@ -1,7 +1,6 @@
 import type { Category } from "@/lib/types";
 
-// Single place to add or remove sources. URLs below are starting candidates;
-// the collector verifies each one and may switch `kind`/`url` if a source has no feed.
+// The collector prefers publisher feeds and uses HTML when a source has none.
 export type SourceKind = "rss" | "json" | "html";
 
 export interface SourceConfig {

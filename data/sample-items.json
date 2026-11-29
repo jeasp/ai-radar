@@ -1,0 +1,658 @@
+{
+  "generatedAt": "2026-11-29T02:36:00.000Z",
+  "items": [
+    {
+      "id": "fdc6f86942892e20",
+      "title": "agentkit/agentkit",
+      "url": "https://github.com/trending?sample=24",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-11-29T02:00:00.000Z",
+      "collectedAt": "2026-11-29T02:30:00.000Z",
+      "excerpt": "A minimal TypeScript framework for building tool-using agents with streaming, retries, and tracing built in.",
+      "meta": {
+        "stars": 18420,
+        "starsToday": 1312,
+        "language": "TypeScript"
+      }
+    },
+    {
+      "id": "830143f9c59f7319",
+      "title": "localllm/runner",
+      "url": "https://github.com/trending?sample=25",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-11-29T02:00:00.000Z",
+      "collectedAt": "2026-11-29T02:30:00.000Z",
+      "excerpt": "Run open-weight LLMs locally with an OpenAI-compatible API. Supports GGUF and MLX.",
+      "meta": {
+        "stars": 42110,
+        "starsToday": 905,
+        "language": "Go"
+      }
+    },
+    {
+      "id": "53f733fe514b2402",
+      "title": "ragbench/ragbench",
+      "url": "https://github.com/trending?sample=26",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-11-29T02:00:00.000Z",
+      "collectedAt": "2026-11-29T02:30:00.000Z",
+      "excerpt": "Evaluation harness for retrieval-augmented generation pipelines.",
+      "meta": {
+        "stars": 3280,
+        "starsToday": 488,
+        "language": "Python"
+      }
+    },
+    {
+      "id": "f68c0c5357a27b9f",
+      "title": "mcp-servers/postgres-explorer",
+      "url": "https://github.com/trending?sample=27",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-11-29T02:00:00.000Z",
+      "collectedAt": "2026-11-29T02:30:00.000Z",
+      "excerpt": "An MCP server that lets assistants inspect Postgres schemas and run read-only queries.",
+      "meta": {
+        "stars": 2150,
+        "starsToday": 301,
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "3709111b4ef3ca17",
+      "title": "visionlab/segment-everything-fast",
+      "url": "https://github.com/trending?sample=28",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-11-29T02:00:00.000Z",
+      "collectedAt": "2026-11-29T02:30:00.000Z",
+      "meta": {
+        "stars": 9800,
+        "starsToday": 260,
+        "language": "Python"
+      }
+    },
+    {
+      "id": "f995de7401f9caa1",
+      "title": "Building agents that can be trusted with long-running tasks",
+      "url": "https://www.anthropic.com/news?sample=1",
+      "sourceId": "anthropic",
+      "sourceName": "Anthropic",
+      "category": "news",
+      "publishedAt": "2026-11-29T01:48:00.000Z",
+      "collectedAt": "2026-11-29T02:18:00.000Z",
+      "excerpt": "A look at how we evaluate agents across multi-hour workflows, what failure modes show up after the first hour, and the guardrails we added to catch them early.",
+      "summary": {
+        "titleKo": "장시간 작업을 맡길 수 있는 에이전트 만들기",
+        "summaryKo": "몇 시간씩 이어지는 에이전트 작업을 어떻게 평가하는지, 한 시간이 지난 뒤 나타나는 실패 유형과 이를 일찍 잡아내는 안전장치를 정리했다.",
+        "model": "claude-haiku-5-5",
+        "generatedAt": "2026-11-29T02:30:00.000Z"
+      }
+    },
+    {
+      "id": "a83e060ba8de4c1f",
+      "title": "로컬에서 돌리는 코딩 에이전트, 어디까지 쓸 만한가",
+      "url": "https://news.hada.io/?sample=34",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "category": "korean",
+      "publishedAt": "2026-11-29T01:30:00.000Z",
+      "collectedAt": "2026-11-29T02:00:00.000Z",
+      "excerpt": "노트북 한 대로 14B 모델을 돌려 실제 리팩터링 작업을 맡겨 본 후기. 속도와 정확도, 그리고 의외의 병목.",
+      "meta": {
+        "upvotes": 87
+      }
+    },
+    {
+      "id": "d8a4d099729dbd9b",
+      "title": "Scaling Test-Time Compute with Learned Verifiers",
+      "url": "https://huggingface.co/papers?sample=14",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-11-29T01:00:00.000Z",
+      "collectedAt": "2026-11-29T01:30:00.000Z",
+      "excerpt": "We train lightweight verifiers that score partial reasoning traces, letting a fixed model trade compute for accuracy on math and code.",
+      "author": "J. Park, M. Chen, et al.",
+      "meta": {
+        "upvotes": 214
+      },
+      "summary": {
+        "titleKo": "학습된 검증기로 추론 시 계산량 확장하기",
+        "summaryKo": "부분 추론 과정을 채점하는 가벼운 검증기를 학습해, 모델을 바꾸지 않고 추론 시 계산량을 늘려 수학·코드 정확도를 높인다.",
+        "model": "claude-haiku-5-5",
+        "generatedAt": "2026-11-29T02:30:00.000Z"
+      }
+    },
+    {
+      "id": "14c6ef97a851e68f",
+      "title": "Introducing structured outputs for realtime voice sessions",
+      "url": "https://openai.com/news/?sample=2",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "news",
+      "publishedAt": "2026-11-29T00:30:00.000Z",
+      "collectedAt": "2026-11-29T01:00:00.000Z",
+      "excerpt": "Realtime sessions can now return JSON that matches a developer-supplied schema, including during interrupted turns.",
+      "summary": {
+        "titleKo": "실시간 음성 세션용 구조화 출력 공개",
+        "summaryKo": "실시간 음성 세션에서도 개발자가 지정한 스키마에 맞는 JSON을 돌려받을 수 있게 됐다. 사용자가 말을 끊는 경우에도 형식이 유지된다.",
+        "model": "claude-haiku-5-5",
+        "generatedAt": "2026-11-29T02:30:00.000Z"
+      }
+    },
+    {
+      "id": "5bd34197d93a8108",
+      "title": "국내 AI 반도체 스타트업, 추론 전용 칩 양산 돌입",
+      "url": "https://www.aitimes.com/?sample=35",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-11-29T00:12:00.000Z",
+      "collectedAt": "2026-11-29T00:42:00.000Z",
+      "excerpt": "내년 1분기부터 국내 데이터센터에 공급을 시작하며, 전력 효율을 기존 대비 2배 높였다고 밝혔다."
+    },
+    {
+      "id": "d992ea937ac0b5e0",
+      "title": "open-models/coder-14b-instruct",
+      "url": "https://huggingface.co/models?sample=29",
+      "sourceId": "hf-models",
+      "sourceName": "HF Trending Models",
+      "category": "opensource",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "collectedAt": "2026-11-29T00:30:00.000Z",
+      "excerpt": "14B code model with a 128k context window, Apache-2.0.",
+      "meta": {
+        "likes": 1240,
+        "downloads": 384000
+      }
+    },
+    {
+      "id": "e2210b68347909d1",
+      "title": "speechlab/whisper-ko-large",
+      "url": "https://huggingface.co/models?sample=30",
+      "sourceId": "hf-models",
+      "sourceName": "HF Trending Models",
+      "category": "opensource",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "collectedAt": "2026-11-29T00:30:00.000Z",
+      "excerpt": "Korean-optimized speech recognition fine-tune.",
+      "meta": {
+        "likes": 512,
+        "downloads": 91000
+      }
+    },
+    {
+      "id": "ef6a897dce42794c",
+      "title": "diffusers-community/flux-lite",
+      "url": "https://huggingface.co/models?sample=31",
+      "sourceId": "hf-models",
+      "sourceName": "HF Trending Models",
+      "category": "opensource",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "collectedAt": "2026-11-29T00:30:00.000Z",
+      "meta": {
+        "likes": 2890,
+        "downloads": 1210000
+      }
+    },
+    {
+      "id": "e2c2471336422e97",
+      "title": "embed-ai/multilingual-e5-xl",
+      "url": "https://huggingface.co/models?sample=32",
+      "sourceId": "hf-models",
+      "sourceName": "HF Trending Models",
+      "category": "opensource",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "collectedAt": "2026-11-29T00:30:00.000Z",
+      "meta": {
+        "likes": 344,
+        "downloads": 2400000
+      },
+      "summary": {
+        "titleKo": "다국어 임베딩 모델 E5-XL",
+        "summaryKo": "100개 이상 언어를 지원하는 임베딩 모델로, 한국어 검색 벤치마크에서 기존 공개 모델보다 높은 점수를 보였다.",
+        "model": "claude-haiku-5-5",
+        "generatedAt": "2026-11-29T02:30:00.000Z"
+      }
+    },
+    {
+      "id": "5b174e86067b9cc1",
+      "title": "AI chip startup raises $400M to take on data-center incumbents",
+      "url": "https://techcrunch.com/category/artificial-intelligence/?sample=3",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "news",
+      "publishedAt": "2026-11-28T23:54:00.000Z",
+      "collectedAt": "2026-11-29T00:24:00.000Z",
+      "excerpt": "The company says its inference accelerator delivers three times the tokens per watt of current GPUs on popular open-weight models.",
+      "author": "Kyle W."
+    },
+    {
+      "id": "e6b41cc9cf14da19",
+      "title": "Long-Context Retrieval Without Positional Interpolation",
+      "url": "https://huggingface.co/papers?sample=15",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-11-28T23:00:00.000Z",
+      "collectedAt": "2026-11-28T23:30:00.000Z",
+      "excerpt": "A simple attention-sink modification extends usable context to 1M tokens with no fine-tuning.",
+      "meta": {
+        "upvotes": 156
+      }
+    },
+    {
+      "id": "efb0e8dc01429536",
+      "title": "A new benchmark for scientific reasoning across 40 disciplines",
+      "url": "https://deepmind.google/discover/blog/?sample=4",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "news",
+      "publishedAt": "2026-11-28T21:36:00.000Z",
+      "collectedAt": "2026-11-28T22:06:00.000Z",
+      "excerpt": "We release a benchmark of graduate-level problems written and verified by domain experts, with held-out sets to limit contamination."
+    },
+    {
+      "id": "dba926404a724ab0",
+      "title": "Diffusion Transformers for Video at 60 FPS",
+      "url": "https://huggingface.co/papers?sample=16",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-11-28T21:00:00.000Z",
+      "collectedAt": "2026-11-28T21:30:00.000Z",
+      "excerpt": "Temporal token merging and a distilled sampler enable real-time 720p generation on a single GPU.",
+      "meta": {
+        "upvotes": 131
+      }
+    },
+    {
+      "id": "3ba30759dc20480b",
+      "title": "정부, 공공 분야 생성형 AI 도입 가이드라인 개정안 발표",
+      "url": "https://www.aitimes.com/?sample=36",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-11-28T20:30:00.000Z",
+      "collectedAt": "2026-11-28T21:00:00.000Z",
+      "excerpt": "개인정보 처리와 외부 API 이용 기준을 구체화하고, 기관별 책임자 지정을 의무화했다."
+    },
+    {
+      "id": "8a971caca9aa1c3d",
+      "title": "Fine-tuning small vision-language models on a single GPU",
+      "url": "https://huggingface.co/blog?sample=5",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face Blog",
+      "category": "news",
+      "publishedAt": "2026-11-28T20:00:00.000Z",
+      "collectedAt": "2026-11-28T20:30:00.000Z",
+      "excerpt": "A practical recipe: LoRA on the language tower, frozen vision encoder, and a data mix that avoids catastrophic forgetting of OCR skills."
+    },
+    {
+      "id": "66f5f5542f019c20",
+      "title": "Smart glasses are getting an on-device assistant this winter",
+      "url": "https://www.theverge.com/ai-artificial-intelligence?sample=6",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "news",
+      "publishedAt": "2026-11-28T18:12:00.000Z",
+      "collectedAt": "2026-11-28T18:42:00.000Z",
+      "excerpt": "The update moves wake-word detection and short answers fully on-device, with longer queries handed off to the cloud."
+    },
+    {
+      "id": "fbb72db10a110d2e",
+      "title": "When Do Agents Ask for Help? Calibrating Uncertainty in Tool Use",
+      "url": "https://huggingface.co/papers?sample=17",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-11-28T18:00:00.000Z",
+      "collectedAt": "2026-11-28T18:30:00.000Z",
+      "meta": {
+        "upvotes": 98
+      },
+      "excerpt": "We measure how often agents escalate to humans and propose a training signal that improves calibration."
+    },
+    {
+      "id": "c1e364005c2f76fb",
+      "title": "RAG 파이프라인에서 청크 크기보다 중요한 것",
+      "url": "https://news.hada.io/?sample=37",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "category": "korean",
+      "publishedAt": "2026-11-28T17:30:00.000Z",
+      "collectedAt": "2026-11-28T18:00:00.000Z",
+      "excerpt": "검색 품질을 좌우하는 건 청크 크기가 아니라 메타데이터와 재순위화라는 실험 결과 정리.",
+      "meta": {
+        "upvotes": 52
+      }
+    },
+    {
+      "id": "3389357c0712c182",
+      "title": "Open-sourcing a multilingual speech model for 1,100 languages",
+      "url": "https://ai.meta.com/blog/?sample=7",
+      "sourceId": "meta-ai",
+      "sourceName": "Meta AI",
+      "category": "news",
+      "publishedAt": "2026-11-28T15:30:00.000Z",
+      "collectedAt": "2026-11-28T16:00:00.000Z",
+      "excerpt": "The release includes weights, a data card, and evaluation scripts for low-resource languages."
+    },
+    {
+      "id": "6479f94e723840a8",
+      "title": "A Korean-English Parallel Corpus for Instruction Tuning",
+      "url": "https://huggingface.co/papers?sample=18",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-11-28T15:00:00.000Z",
+      "collectedAt": "2026-11-28T15:30:00.000Z",
+      "meta": {
+        "upvotes": 74
+      },
+      "excerpt": "2.1M human-verified instruction pairs with dialect and honorific annotations."
+    },
+    {
+      "id": "a21024e2ae2aa437",
+      "title": "Enterprise buyers are consolidating around two or three model vendors",
+      "url": "https://techcrunch.com/category/artificial-intelligence/?sample=8",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "news",
+      "publishedAt": "2026-11-28T12:48:00.000Z",
+      "collectedAt": "2026-11-28T13:18:00.000Z",
+      "excerpt": "A survey of 300 CIOs finds procurement teams shrinking their vendor lists as usage-based bills grow."
+    },
+    {
+      "id": "082ae7580b05f1f5",
+      "title": "한국어 LLM 리더보드, 상위권 모델 순위 변동",
+      "url": "https://www.aitimes.com/?sample=38",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-11-28T09:00:00.000Z",
+      "collectedAt": "2026-11-28T09:30:00.000Z",
+      "excerpt": "새로 공개된 오픈 모델 두 종이 상위 5위 안에 진입했다."
+    },
+    {
+      "id": "694961d7e59fba53",
+      "title": "Safety evaluations for the latest reasoning models",
+      "url": "https://openai.com/news/?sample=9",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "news",
+      "publishedAt": "2026-11-28T07:00:00.000Z",
+      "collectedAt": "2026-11-28T07:30:00.000Z",
+      "excerpt": "We describe the red-teaming process, the categories we tested, and the mitigations applied before release."
+    },
+    {
+      "id": "aea7a0bf2433006c",
+      "title": "Mixture-of-Experts Routing Collapse and How to Prevent It",
+      "url": "https://huggingface.co/papers?sample=19",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-11-28T05:00:00.000Z",
+      "collectedAt": "2026-11-28T05:30:00.000Z",
+      "meta": {
+        "upvotes": 66
+      }
+    },
+    {
+      "id": "869464e917520ece",
+      "title": "How developers are using the Model Context Protocol in production",
+      "url": "https://www.anthropic.com/news?sample=10",
+      "sourceId": "anthropic",
+      "sourceName": "Anthropic",
+      "category": "news",
+      "publishedAt": "2026-11-28T01:00:00.000Z",
+      "collectedAt": "2026-11-28T01:30:00.000Z",
+      "excerpt": "Patterns from teams running MCP servers at scale: auth, rate limiting, and keeping tool descriptions short."
+    },
+    {
+      "id": "a9aca37a2b2c4087",
+      "title": "tiny-llm/phi-mini-reasoning",
+      "url": "https://huggingface.co/models?sample=33",
+      "sourceId": "hf-models",
+      "sourceName": "HF Trending Models",
+      "category": "opensource",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "collectedAt": "2026-11-28T00:30:00.000Z",
+      "meta": {
+        "likes": 178,
+        "downloads": 45000
+      }
+    },
+    {
+      "id": "7fd7e56e01c639d9",
+      "title": "Sparse Autoencoders Reveal Planning Features in Code Models",
+      "url": "https://huggingface.co/papers?sample=20",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-11-27T23:00:00.000Z",
+      "collectedAt": "2026-11-27T23:30:00.000Z",
+      "meta": {
+        "upvotes": 59
+      },
+      "excerpt": "Features that activate several tokens before a function call suggest models plan ahead."
+    },
+    {
+      "id": "f08ff09186f2fa90",
+      "title": "MCP 서버를 직접 만들어 보며 배운 것들",
+      "url": "https://news.hada.io/?sample=39",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "category": "korean",
+      "publishedAt": "2026-11-27T21:00:00.000Z",
+      "collectedAt": "2026-11-27T21:30:00.000Z",
+      "meta": {
+        "upvotes": 41
+      }
+    },
+    {
+      "id": "541f3d4152214106",
+      "title": "Tokenizer choices and their hidden cost in multilingual models",
+      "url": "https://huggingface.co/blog?sample=11",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face Blog",
+      "category": "news",
+      "publishedAt": "2026-11-27T20:00:00.000Z",
+      "collectedAt": "2026-11-27T20:30:00.000Z"
+    },
+    {
+      "id": "39891582c9d93324",
+      "title": "Efficient RLHF with Offline Preference Replay",
+      "url": "https://huggingface.co/papers?sample=21",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "collectedAt": "2026-11-27T17:30:00.000Z",
+      "meta": {
+        "upvotes": 41
+      }
+    },
+    {
+      "id": "57c834a16e5def56",
+      "title": "The fight over AI training data moves to the courts again",
+      "url": "https://www.theverge.com/ai-artificial-intelligence?sample=12",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "news",
+      "publishedAt": "2026-11-27T05:00:00.000Z",
+      "collectedAt": "2026-11-27T05:30:00.000Z",
+      "excerpt": "Three new lawsuits filed this week target how web-scraped data was licensed and filtered."
+    },
+    {
+      "id": "edcbe5b488e8b12a",
+      "title": "Benchmarking Multimodal Models on Real-World Charts",
+      "url": "https://huggingface.co/papers?sample=22",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-11-27T01:00:00.000Z",
+      "collectedAt": "2026-11-27T01:30:00.000Z",
+      "meta": {
+        "upvotes": 33
+      },
+      "excerpt": "A dataset of 12k charts scraped from public reports with questions requiring multi-step reading."
+    },
+    {
+      "id": "af37231a5c8e8a79",
+      "title": "AI 기본법 시행령 초안 공개, 고영향 AI 기준 마련",
+      "url": "https://www.aitimes.com/?sample=40",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-11-26T23:00:00.000Z",
+      "collectedAt": "2026-11-26T23:30:00.000Z"
+    },
+    {
+      "id": "0243955fec021bb1",
+      "title": "Weather forecasting model now issues 15-day global forecasts",
+      "url": "https://deepmind.google/discover/blog/?sample=13",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "category": "news",
+      "publishedAt": "2026-11-26T05:00:00.000Z",
+      "collectedAt": "2026-11-26T05:30:00.000Z",
+      "excerpt": "The model runs in under a minute on a single accelerator and outperforms the operational baseline on most variables."
+    },
+    {
+      "id": "a95641ed24b71518",
+      "title": "On the Limits of Synthetic Data for Pretraining",
+      "url": "https://huggingface.co/papers?sample=23",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "collectedAt": "2026-11-26T00:30:00.000Z",
+      "meta": {
+        "upvotes": 27
+      }
+    },
+    {
+      "id": "43b2c774934e978b",
+      "title": "사내 문서 검색에 임베딩 모델 적용한 후기",
+      "url": "https://news.hada.io/?sample=41",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "category": "korean",
+      "publishedAt": "2026-11-25T19:00:00.000Z",
+      "collectedAt": "2026-11-25T19:30:00.000Z",
+      "excerpt": "다국어 임베딩 모델 세 가지를 비교한 결과와 운영하면서 겪은 문제들.",
+      "meta": {
+        "upvotes": 23
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "category": "news",
+      "ok": true,
+      "fetchedCount": 2,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "category": "news",
+      "ok": true,
+      "fetchedCount": 2,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "category": "news",
+      "ok": true,
+      "fetchedCount": 2,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta AI",
+      "category": "news",
+      "ok": false,
+      "fetchedCount": 0,
+      "error": "HTTP 403 Forbidden",
+      "lastSuccessAt": "2026-11-28T16:00:00.000Z"
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "category": "news",
+      "ok": true,
+      "fetchedCount": 2,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "category": "news",
+      "ok": true,
+      "fetchedCount": 2,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge AI",
+      "category": "news",
+      "ok": true,
+      "fetchedCount": 2,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    },
+    {
+      "id": "hf-papers",
+      "name": "HF Daily Papers",
+      "category": "papers",
+      "ok": true,
+      "fetchedCount": 10,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    },
+    {
+      "id": "github-trending",
+      "name": "GitHub Trending",
+      "category": "opensource",
+      "ok": true,
+      "fetchedCount": 5,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    },
+    {
+      "id": "hf-models",
+      "name": "HF Trending Models",
+      "category": "opensource",
+      "ok": true,
+      "fetchedCount": 5,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    },
+    {
+      "id": "geeknews",
+      "name": "GeekNews",
+      "category": "korean",
+      "ok": true,
+      "fetchedCount": 4,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    },
+    {
+      "id": "aitimes",
+      "name": "AI타임스",
+      "category": "korean",
+      "ok": true,
+      "fetchedCount": 4,
+      "lastSuccessAt": "2026-11-29T02:36:00.000Z"
+    }
+  ]
+}
