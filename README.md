@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI 레이더 📡
 
-## Getting Started
+AI 관련 최신 소식을 한곳에 모아 보는 개인 대시보드입니다.
+공식 블로그, 뉴스, 논문, 오픈소스, 한국어 소스 12곳을 **6시간마다 자동으로 수집**합니다.
 
-First, run the development server:
+## 특징
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **4칸 대시보드**: 뉴스·블로그 / 논문 / 오픈소스 / 한국어 (모바일에서는 탭)
+- **검색**: 모든 칸을 한 번에 필터링 (`/` 키)
+- **읽음 표시 · 북마크**: 로그인 없이 브라우저에 저장
+- **다크 / 라이트 모드**
+- **서버·DB 없음**: GitHub Actions가 수집해서 JSON 파일로 저장하고, 정적 사이트로 배포
+
+## 구조
+
+```
+GitHub Actions (6시간마다)
+  └─ npm run collect ─→ data/items.json 갱신 ─→ 커밋
+                                                 └─→ Vercel 자동 재배포
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| 경로 | 역할 |
+|---|---|
+| `src/config/sources.ts` | 수집할 소스 목록 (여기만 고치면 소스 추가/삭제) |
+| `scripts/collect.ts` | 수집기: RSS / JSON API / HTML에서 글을 모아 정리 |
+| `src/lib/types.ts` | 수집기와 화면이 공유하는 데이터 형식 |
+| `data/items.json` | 최근 30일치 수집 결과 |
+| `src/components/` | 대시보드 화면 |
+| `.github/workflows/collect.yml` | 자동 수집 스케줄 |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 소스
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| 분류 | 소스 |
+|---|---|
+| 뉴스·블로그 | OpenAI, Anthropic, Google DeepMind, Meta AI, Hugging Face Blog, TechCrunch AI, The Verge AI |
+| 논문 | Hugging Face Daily Papers |
+| 오픈소스 | GitHub Trending (AI 관련만), Hugging Face 인기 모델 |
+| 한국어 | GeekNews (AI 관련만), AI타임스 |
 
-## Learn More
+## 로컬 실행
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm install
+npm run collect   # 최신 소식 수집 → data/items.json
+npm run dev       # http://localhost:3000
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 기술
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Next.js 16 · React 19 · Tailwind CSS 4 · TypeScript · Cheerio · GitHub Actions · Vercel
 
-## Deploy on Vercel
+## 로드맵
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] Claude API로 글마다 한국어 요약
+- [ ] 소스별 필터, 중요도 표시
+- [ ] 데일리 브리핑
