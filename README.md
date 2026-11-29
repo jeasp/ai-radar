@@ -15,9 +15,11 @@ AI 관련 최신 소식을 한곳에 모아 보는 개인 대시보드입니다.
 
 ```
 GitHub Actions (6시간마다)
-  └─ npm run collect ─→ data/items.json 갱신 ─→ 커밋
-                                                 └─→ Vercel 자동 재배포
+  ├─ collect: npm run collect ─→ data/items.json 갱신 ─→ 바뀐 게 있으면 커밋
+  └─ deploy:  npm run build (정적 export) ─→ GitHub Pages 배포
 ```
+
+🔗 **https://jeasp.github.io/ai-radar/**
 
 | 경로 | 역할 |
 |---|---|
@@ -26,7 +28,7 @@ GitHub Actions (6시간마다)
 | `src/lib/types.ts` | 수집기와 화면이 공유하는 데이터 형식 |
 | `data/items.json` | 최근 30일치 수집 결과 |
 | `src/components/` | 대시보드 화면 |
-| `.github/workflows/collect.yml` | 자동 수집 스케줄 |
+| `.github/workflows/collect.yml` | 자동 수집 + 배포 스케줄 |
 
 ## 소스
 
@@ -47,7 +49,7 @@ npm run dev       # http://localhost:3000
 
 ## 기술
 
-Next.js 16 · React 19 · Tailwind CSS 4 · TypeScript · Cheerio · GitHub Actions · Vercel
+Next.js 16 · React 19 · Tailwind CSS 4 · TypeScript · Cheerio · GitHub Actions · GitHub Pages
 
 ## 로드맵
 
