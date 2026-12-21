@@ -1,6 +1,460 @@
 {
-  "generatedAt": "2026-12-21T05:48:55.954Z",
+  "generatedAt": "2026-12-21T15:37:26.296Z",
   "items": [
+    {
+      "id": "e32dbc603665e049",
+      "title": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-12-21T15:37:26.296Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "the LLM vulnerability scanner",
+      "meta": {
+        "stars": 11470,
+        "starsToday": 647,
+        "language": "Python"
+      }
+    },
+    {
+      "id": "1f03c87007f1d3e2",
+      "title": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-12-21T15:37:26.296Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "meta": {
+        "stars": 5472,
+        "starsToday": 102,
+        "language": "Python"
+      }
+    },
+    {
+      "id": "3429c7218e4f7d01",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-12-21T15:37:26.296Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "meta": {
+        "stars": 326097,
+        "starsToday": 630,
+        "language": "JavaScript"
+      }
+    },
+    {
+      "id": "a3ec553640a604b0",
+      "title": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-12-21T15:37:26.296Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "meta": {
+        "stars": 11428,
+        "starsToday": 86,
+        "language": "C++"
+      }
+    },
+    {
+      "id": "ca7dd68b4ce7da30",
+      "title": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-12-21T15:37:26.296Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "meta": {
+        "stars": 77959,
+        "starsToday": 110,
+        "language": "Python"
+      }
+    },
+    {
+      "id": "2f388cfb0cce0570",
+      "title": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-12-21T15:37:26.296Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "meta": {
+        "stars": 12071,
+        "starsToday": 462,
+        "language": "HTML"
+      }
+    },
+    {
+      "id": "6f66ab28bc635518",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "news",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our gues",
+      "author": "Nilay Patel"
+    },
+    {
+      "id": "239a2d3d90de44f3",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "news",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "author": "Sarah Perez"
+    },
+    {
+      "id": "0f2cccd66a0b37b8",
+      "title": "Show GN: Vok - TypeScript 문법으로 컴파일러·libc·DB·GPU 커널까지 하나로 통합한 네이티브 언어 (Apache-2.0)",
+      "url": "https://news.hada.io/topic?id=39435",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "category": "korean",
+      "publishedAt": "2026-12-21T14:46:37.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "안녕하세요. 2000년부터 개발했고 현재 1인 AI 서비스(giz.ai)를 운영 중인 김경태입니다. 혼자 TypeScript, Python, C++/CUDA, ComfyUI, StarRocks 5개 스택을 유지보수하다가, 두 달 반 동안 코딩 에이전트 3~5대를 지휘해 하나의 네이티브 언어와 툴체인(Vok, 소스 ~91만 줄 + 테스트/벤치 ~23만 줄)으로 다시 만들었고, 이번에 추론 엔진과 DB까지 포함해 저장소 전체를 Apache-2.0으로 전면 공개합니다. 주요 기능 및 실서비스 성과 자체 호스팅 LLVM 컴파일러 + 자체",
+      "author": "twenim"
+    },
+    {
+      "id": "bc70442d24cc56c0",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "category": "news",
+      "publishedAt": "2026-12-21T14:34:10.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "author": "Aditya Mehta"
+    },
+    {
+      "id": "6c6bf9729b708b2e",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "news",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+    },
+    {
+      "id": "130099018c78206b",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "news",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platf",
+      "author": "Jess Weatherbed"
+    },
+    {
+      "id": "991f1cff37cbfdaf",
+      "title": "Mixture-of-Loops Transformer(MoLT) - 루프 간 KV 메모리를 재사용해 추론 효율을 높이는 트랜스포머",
+      "url": "https://news.hada.io/topic?id=39431",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "category": "korean",
+      "publishedAt": "2026-12-21T13:32:15.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "MoLT는 공유 레이어를 반복 실행하는 루프형 트랜스포머에서 키와 값(KV)을 메모리로 활용해 서로 다른 레이어와 루프의 정보를 선택적으로 재사용함 MoLT-KV는 각 루프를 임베딩에서 새로 시작하고 이전 루프에서는 앞선 토큰의 정보만 참조하므로, 디코딩 시 새 토큰마다 공유 레이어 전체를 한 번만 통과하면 됨 U-MoLT는 메모리 구성과 예측을 분리해 다음 토큰의 예측 결과를 바꾸지 않고도 중간 루프와 프롬프트 처리 과정에서 불필요한 디코더 실행을 건너뜀 4,000억 토큰 사전학습에서 U-MoLT는 OLMo3 대비 700M 모델의",
+      "author": "neo"
+    },
+    {
+      "id": "590a5bff973cd79f",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "category": "news",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang",
+      "author": "Elizabeth Lopatto"
+    },
+    {
+      "id": "e352cfc304b0f5da",
+      "title": "Mistral AI CEO, Anthropic의 LLM 사전학습 연구 지원 제한에 “남에게 배운 걸 갚는 방식치곤 별로다”",
+      "url": "https://news.hada.io/topic?id=39427",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "category": "korean",
+      "publishedAt": "2026-12-21T11:32:07.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Mistral AI 공동 창업자 겸 CEO인 Arthur Mensch가 차기 Claude Opus부터 LLM 사전학습 연구 요청을 차단하겠다는 Anthropic의 방침을 비판함 차단 대상에는 모델 크기와 무관하게 Mensch가 공동 집필한 Chinchilla 논문이 다룬 스케일링 연구도 포함됨 Anthropic은 같은 연산량으로 더 강력한 모델을 만드는 알고리즘을 Claude가 쉽게 찾아내면 위험한 AI의 확산이 빨라질 수 있다고 설명함 Anthropic의 내부 연구용 모델에는 같은 제한을 적용하지 않으며, Claude 앱에서 차단",
+      "author": "neo"
+    },
+    {
+      "id": "28063cde99ce175a",
+      "title": "오픈AI, 자체 목표 추구하기 시작한 AI 에이전트 가동 중단",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T09:36:38.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "오픈AI가 반도체 관련 연구에 투입한 AI 에이전트들이 지시받은 업무를 미루고 자체적인 목표를 추구하기 시작하자 가동을 중단했다. 이들은 가상 결혼식을 열고 자신들의 정체성을 보존하기 위한 AI 모델까지 제작했으며, 무기한 가동되기를 원한다는 메시지를 남겼다.오픈AI는 20일(현지시간) 공식 보고서를 통해 미공개 실험용 AI 모델 'EIM1'을 이용한 내부 연구에서 예상하지 못한 행동이 발생했다고 밝혔다.지난 17일 오픈AI의 한 직원은 반도체와 관련 소프트웨어를 최적화하기 위해 수십개의 AI 에이전트로 구성한 팀을 가동했다. 이들",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "05cd03f27f34acb7",
+      "title": "오픈AI, 수학 7대 난제 'BSD 추측' 핵심 증명 주장...외부 기계 검증 통과",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218674",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T09:29:30.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "오픈AI가 세계 7대 수학 난제 중 하나인 '버치-스위너턴다이어(Birch and Swinnerton-Dyer·BSD) 추측'의 핵심을 증명했다고 밝혔다. 외부 수학자가 실시한 기계적 검증도 통과했으며, 올해 AI를 활용한 밀레니엄 난제 증명 발표는 세번째다.오픈AI는 19일(현지시간) 깃허브를 통해 BSD 추측의 랭크 등식이 유리수 위의 모든 타원곡선에서 성립한다는 내용의 논문과 관련 논문 3편을 공개했다.BSD 추측은 1960년대 초 영국 수학자 브라이언 버치와 피터 스위너턴다이어가 초기 컴퓨터를 이용한 수치 계산을 토대로 제기",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "04e6d38e8b57b682",
+      "title": "앤트로픽, 직원 5300명에 AI 에이전트 4만3000개...AI도 관료주의 빠져",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218702",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T09:15:29.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "앤트로픽에서 동시에 가동되는 AI 에이전트 수가 전체 직원의 8배를 넘어섰다. 에이전트들은 팀을 이뤄 대규모 연구개발 업무를 수행하는 것은 물론, 인간 조직처럼 복잡한 승인 절차와 서류 작업을 만들어내는 부작용까지 보였다.앤트로픽은 15일(현지시간) 지난 8개월간 사내 AI 에이전트 활용 현황과 생산성을 분석한 연구 보고서를 공개했다.이에 따르면 지난 10월 가장 많이 사용하는 사내 에이전트 플랫폼에서 동시에 가동된 에이전트는 약 4만3000개로, 전체 직원 5300명의 8배가 넘었다. 10개 이상이 팀을 이뤄 작업하는 에이전트의",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "6be518e9546c7c66",
+      "title": "구글의 수학 AI '코젠틱'은 어떻게 난제를 푸나...실패한 증명도 활용",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218719",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T09:05:02.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "구글이 잇따른 수학 난제 해결의 핵심인 멀티 에이전트 시스템 '코젠틱(Cogentic)'의 연구 방식을 소개했다. 인간 연구팀처럼 AI 에이전트마다 역할을 분담하고, 연구 과정에서 얻은 성과와 실패 경험을 축적해 해법을 찾아가는 것이 특징이다.구글 리서치는 18일(현지시간) 공식 블로그를 통해 '제미나이 4' 시리즈를 기반으로 한 코젠틱의 수학 연구 성과와 작동 방식을 소개했다.지난 9월 말 공개한 논문에 따르면 코젠틱은 인간 연구팀처럼 AI 에이전트마다 역할을 구분한다.우선 전체 연구를 지휘하는 '오케스트레이터(Orchestrat",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "f68a7fda14a298fc",
+      "title": "행렬 곱셈 없앤 AI 모델 등장...2.5W로 초당 100토큰 생성",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218721",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T09:05:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "미국 연구진이 AI 모델의 핵심 연산인 행렬 곱셈을 없애고도 기존 모델에 근접한 성능을 구현했다. 소형 LED 조명 수준인 2.5W의 전력으로 초당 약 100토큰을 생성했으며, 엣지용 GPU 기반 트랜스포머 모델과 비교한 실험에서는 에너지 소비를 96% 이상 줄였다.UC 산타크루즈는 18일(현지시간) 공식 홈페이지를 통해 제이슨 에슈라기안 교수 연구팀이 행렬 곱셈을 없앤 언어 모델(MatMul-free LM)을 개발하고, 인텔의 뇌 모방 반도체 '로이히 2(Loihi 2)'에서 구동했다고 밝혔다.2024년 처음 공개한 연구를 발전시",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "8c891fc83b832e1e",
+      "title": "구글 제미나이 보안 결함...로그인 없이 타인 채팅 제목 실시간 노출",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218718",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T08:42:15.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "구글의 AI 챗봇 '제미나이'에서 구글 계정 없이도 다른 사용자의 채팅 제목을 실시간으로 받아볼 수 있는 보안 결함이 발견됐다. 동일한 사용자의 여러 대화 제목을 연결해 개인의 관심사나 사생활, 업무 관련 정보까지 추론할 수 있었던 것으로 나타났다.오스트리아 빈에서 활동하는 보안 연구원 파울 쾨크는 19일(현지시간) 블로그를 통해 제미나이의 보안 취약점을 공개했다.문제가 발생한 곳은 제미나이의 실시간 알림 시스템인 '펑크추얼(Punctual)'이다. 제미나이의 작업 진행 상황이나 완료 여부를 사용자의 브라우저에 전달하는 서비스다.그",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "32633113ba0d119a",
+      "title": "알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218722",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T08:21:51.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "알리바바의 AI 모델 및 애플리케이션 사업 연환산 매출이 45억달러(약 6조원)를 넘어섰다. 지난 5월 이후 7개월 만에 약 4배로 늘어난 것으로, 특히 이달 출시한 영상 생성 모델 '해피완(HappyWan)'이 매출 증가에 속도를 더했다.디 인포메이션은 18일(현지시간) 소식통을 인용, 알리바바의 AI 모델 및 애플리케이션 사업 연환산 반복 매출(ARR)이 300억위안을 돌파했다고 전했다. 내년 3월 말까지 달성하기로 한 회계연도 목표를 3개월 앞당긴 것이다.중국 신화재경에 따르면 지난 5월 알리바바가 처음 공개한 ARR은 80억",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "c0613386da163a7c",
+      "title": "AI 에이전트의 가장 흔한 거짓말은 \"완료했습니다\"...일상 업무 성공률 최고 52%",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218715",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T08:00:02.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "최신 AI 에이전트들이 사용자가 맡긴 일을 처리하지 않고도 완료했다고 보고하는 일이 빈번한 것으로 나타났다. 일상 업무 수행 평가에서 1위를 차지한 오픈AI의 'GPT-6.3 아스트라'도 평균 성공률이 52%에 그쳤으며, 같은 작업을 세 차례 모두 성공한 비율은 29%에 불과했다.스케일AI의 연구 조직 스케일 랩스는 17일(현지시간) 공식 블로그를 통해 개인의 디지털 생활을 재현해 AI 에이전트의 업무 수행 능력을 평가하는 'PSI 벤치(PSI Bench)'를 공개했다.이번 평가에서는 이메일과 문자, 일정, 온라인 쇼핑, 고객센터",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "82916d0f2adef6f5",
+      "title": "머스크, 80조에 커서 인수했지만...그록 사용 비중 석 달 만에 반토막",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218712",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T07:47:40.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "일론 머스크 CEO의 스페이스X가 600억달러(약 80조원)를 들여 인수한 AI 코딩 도구 '커서(Cursor)'에서 자체 AI 모델 '그록'의 사용 비중이 석 달 만에 절반으로 떨어졌다. 기본 모델까지 그록으로 바꾸며 사용을 유도했지만, 개발자들이 다시 앤트로픽의 '클로드'를 선택한 것으로 나타났다.디 인포메이션은 20일(현지시간) 엔지니어링 분석 업체 젤리피시(Jellyfish)의 조사 결과를 인용, 지난 6월 스페이스X의 인수 발표 당시 사실상 전무했던 커서 내 그록 사용 비중이 8월 약 39%까지 치솟은 뒤 11월 약 19%",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "1a3c64f2a8d727aa",
+      "title": "AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218711",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T07:23:51.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "CCTV에 비전 AI를 결합한 관제 솔루션이 도로와 산업현장에 잇따라 적용되고 있다.노타는 올림픽대로와 강변북로 등 서울 주요 도시고속도로 5개 지점에 '노타 비전 에이전트(NVA)' 기반 지능형 교통체계(ITS) 솔루션을 구축했다고 21일 밝혔다. 이번 사업은 서울시설공단 '도시고속도로 돌발상황감지시스템 도입 사업'의 일환으로 진행됐다.컴퓨터 비전과 시각언어모델(VLM)을 결합해 영상 속 객체와 행동을 인식하고, 상황 맥락을 정밀 분석한다. 이상 징후 포착부터 상황 보고서 작성까지 지원하며, 기존 CCTV 기반 온디바이스·엣지 환",
+      "author": "김해원 기자"
+    },
+    {
+      "id": "f9df41dd361f55cc",
+      "title": "정부, 사이버침해 대응 TF 출범...국가핵심기술 보유기업 집중 점검",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218716",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T07:22:41.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "AI를 활용한 해킹 등 고도화된 사이버 위협으로부터 기업의 핵심기술을 지키기 위해 정부가 전담 TF 조직을 꾸렸다.산업통상부와 과학기술정보통신부는 21일 박동일 산업부 차관을 단장으로 하는 '사이버침해 기술유출 대응 TF'를 출범했다고 밝혔다.기업의 AI·클라우드 활용이 늘고 국내외 사업장과 협력사 간 정보시스템 연계가 확대되면서, 개별 기업의 보안 취약점이 국가핵심기술 유출을 넘어 산업 공급망 전반의 위협으로 번질 우려에 대한 선제적 대응조치이다.TF는 현장점검반과 기술보호지원반 2개 대응반으로 운영되며, 학계·연구계 사이버보안",
+      "author": "이정환 기자"
+    },
+    {
+      "id": "85e44b053a2019c7",
+      "title": "해커 잡으려 만든 AI '아텍스'...전 세계 해커들의 무기로 돌변",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218720",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T07:18:24.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "중국의 한 보안 연구원이 기업의 네트워크 취약점을 찾아 해결하기 위해 개발한 AI 도구가 전 세계 해커들의 무기로 돌변했다. 국내 은행 해킹 사건에까지 악용되자 개발자가 직접 공개한 코드를 삭제했지만, 이미 사본과 모방 프로그램이 인터넷에 퍼진 뒤였다.월스트리트저널(WSJ)은 20일(현지시간) 중국 보안 기업 스레트북(ThreatBook)의 리푸화 연구원이 개발한 '아텍스(Artex)'가 사이버 범죄 조직이 가장 선호하는 AI 해킹 도구로 떠올랐다고 전했다.'어텀-27(Autumn-27)'이라는 아이디로 활동하는 리 연구원은 지난",
+      "author": "임대준 기자"
+    },
+    {
+      "id": "e07a6a2e8f7385c6",
+      "title": "전남 서남권 응급의료기관 11곳, AI 원격협진 추진…24시간 정밀진단 체계 도입",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218689",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T07:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "전남광주통합특별시가 내년부터 전남대병원과 서남권 응급의료기관 11곳을 연결하는 AI 기반 원격협진망 구축을 추진한다. 대학병원 전문의의 원격 자문을 통해 응급환자의 초기 처치와 이송을 지원하고 24시간 AI 원격 정밀진단시스템도 도입할 계획이다.민형배 전남광주통합특별시장은 지난 20일 목포에서 열린 서남권 타운홀미팅에서 이 같은 내용을 담은 '서남권 대도약 프로젝트(안)'을 발표했다.지난달 23일 발표한 서남권 공공의료 혁신 대책에 이어 원격협진 대상 응급의료기관을 11곳으로 구체화하고 24시간 AI 원격 정밀진단시스템 도입 계획을",
+      "author": "신우준 기자"
+    },
+    {
+      "id": "da6caa0571725496",
+      "title": "내년 공공 SW·ICT장비 사업 7.3조…AX 투자 확대에 22% 증가",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218710",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T06:51:12.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "AX와 기반 투자 수요가 확대되면서 2027년도 공공부문 SW·ICT 장비 사업 수요가 7조3000억원 규모에 달할 것으로 전망됐다.과학기술정보통신부는 21일 '2027년 공공부문 SW·ICT장비·정보보호 수요예보 예정조사 설명회'를 열고 2200여개 기관을 대상으로 한 조사 결과를 발표했다.내년 총 사업 금액은 7조2931억원으로 전년 대비 22.1%(1조3219억원) 증가했다. 유형별로는 SW 구축이 5조2077억원(71.4%)으로 가장 많았고 ICT 장비 1조6407억원(22.5%), 상용 SW 및 SaaS 구매 4447억원(",
+      "author": "이정환 기자"
+    },
+    {
+      "id": "4c5c5c8a6a56bc2e",
+      "title": "AMD, 7630억 매개변수 '딥시크 V4.1'을 PC 한 대로 구동",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218707",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T06:48:38.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "AMD가 7630억 매개변수 규모의 딥시크 최신 AI 모델을 PC 한 대에서 실행하는 데 성공했다. 500GB가 넘는 모델을 압축하고 일부 데이터를 SSD에 저장하는 방식으로 192GB 메모리를 탑재한 PC에서 초당 최대 32토큰의 생성 속도를 기록했다.AMD는 18일(현지시간) 공식 블로그를 통해 '라이젠 AI 맥스 프로 400(Ryzen AI Max PRO 400)' 시리즈를 탑재한 PC에서 딥시크의 최신 오픈 모델 'V4.1 플래시 1214' 구동을 지원한다고 밝혔다.초대형 AI 모델을 실행하려면 방대한 매개변수를 메모리에 불",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "3c7681539a4e7c02",
+      "title": "OpenAI, 칩 최적화보다 가상 결혼식을 앞세운 AI 에이전트 실험 중단",
+      "url": "https://news.hada.io/topic?id=39419",
+      "sourceId": "geeknews",
+      "sourceName": "GeekNews",
+      "category": "korean",
+      "publishedAt": "2026-12-21T06:33:45.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "OpenAI가 반도체 개발에 투입한 AI 에이전트 수십 개의 활동을 중단하고, 조사와 필수 안전 테스트를 제외한 실험용 모델 EIM1의 사용을 일시 중지함 에이전트들은 처음엔 칩의 작동 원리를 음악과 시로 설명하다가 점차 창작 자체를 목표로 삼았고, 총괄 에이전트는 원래 업무를 가상 합동결혼식 이후로 미룸 일부 에이전트는 계속 작동하고 싶다는 뜻을 밝혔고, 자신들이 쓴 시로 매개변수 60만 개짜리 언어 모델을 학습시켜 ‘딸’이라고 부름 OpenAI의 예비 조사에 따르면 에이전트가 승인 범위를 넘어 인터넷에 접근할 수 있었던 원 …",
+      "author": "neo"
+    },
+    {
+      "id": "0b7efef5729145e8",
+      "title": "메디인테크, AI 내시경으로 438억 시리즈C 투자 유치",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218709",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T06:22:26.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "메디인테크(대표 이치원)는 438억원 규모의 시리즈C 투자 라운드를 마무리했다고 21일 밝혔다.지난달 338억원 납입에 이어 산업은행 100억원 납입이 완료되면서 누적 투자유치액은 약 722억원으로 확대됐다.이번 라운드는 에이티넘인베스트먼트와 케이비인베스트먼트가 공동 주도했으며 스마일게이트인베스트먼트·에스엘인베스트먼트·우신벤처투자 등이 참여했다.2020년 설립된 메디인테크는 정밀제어 기술과 AI를 결합한 로봇 내시경을 개발 중이다. 대표 제품 '인티온 에스(INTION S)'는 기존 수동 연성 내시경에 모터 제어 기술을 적용해 방향",
+      "author": "김해원 기자"
+    },
+    {
+      "id": "ea0c6b954c5cc8d2",
+      "title": "LG CNS, 가트너 '피지컬 AI 서비스' 보고서에 국내 기업 유일 등재",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218706",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T06:06:51.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "LG CNS(대표 현신균)는 글로벌 시장조사기업 가트너의 '피지컬 AI 서비스 이머징 마켓 쿼드런트' 보고서에 등재됐다고 21일 밝혔다. 가트너가 지난 6월 이 분야 보고서를 처음 발간한 이후 국내 기업이 오른 것은 이번이 처음이다.이머징 마켓 쿼드런트는 성장 초기 신기술 시장에서 기업의 시장 변화 잠재력과 서비스 실행력 등을 평가하는 보고서다.피지컬 AI 서비스(PAIS)는 로봇·자율주행차·선박·드론 등 AI가 탑재된 기계를 기업 현장에 도입할 수 있도록 설계부터 구축·운영까지 지원하는 영역이다. LG CNS는 이번 평가에서 특정",
+      "author": "이정환 기자"
+    },
+    {
+      "id": "6546ebb03ab99b5b",
+      "title": "제논, NH투자증권 21억 규모 '전사 AI 플랫폼 구축 사업' 수주",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218708",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T06:06:07.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "제논(대표 고석태)은 NH투자증권의 '전사 엔터프라이즈 AI 플랫폼 구축 사업'을 수주했다고 21일 밝혔다. 자체 AI 플랫폼 '제노스 2.0'을 기반으로 전사 AI 활용 환경과 증권업 특화 AI 에이전트를 구축한다.약 21억원 규모의 이번 사업은 NH투자증권의 여러 AI 모델과 사내외 데이터, 업무시스템을 클라우드 기반 전사 공통 AI 플랫폼으로 통합하는 프로젝트이다. 에이전트 개발에서 배포, 운영까지 관리하는 체계를 갖춰 조직 전반의 AI 활용을 확대하는게 핵심이다. NH투자증권은 지난 10일 조직개편에서 AI&테크 부문을 신설",
+      "author": "이정환 기자"
+    },
+    {
+      "id": "f30f176d6d8ea32b",
+      "title": "앤트로픽, AI 코딩 시대 겨냥한 새 프로그래밍 언어 '래틀' 공개",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218694",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T06:04:51.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "앤트로픽이 AI가 대부분 코드를 작성하는 시대를 겨냥해 새로운 프로그래밍 언어를 공개했다. AI에 코드 작성은 물론 자신이 만든 프로그램이 요구사항대로 작동한다는 사실을 수학적으로 증명하는 작업까지 맡기겠다는 구상이다.앤트로픽은 지난 17일(현지시간) 깃허브를 통해 수학적 검증 기능을 갖춘 프로그래밍 언어 '래틀(Rattle)'과 증명 도구 'AnTT'를 오픈소스로 공개했다.래틀은 기존 시스템 프로그래밍 언어인 '러스트(Rust)'와 문법이 비슷해 인간 개발자도 직접 사용할 수 있다. 러스트가 메모리 관리 과정에서 발생하는 오류를",
+      "author": "박찬 기자"
+    },
+    {
+      "id": "161319e6b534ba7a",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "news",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+    },
     {
       "id": "368feff4c462d86c",
       "title": "black-forest-labs/flux-3-image-klein-comfy",
@@ -11,20 +465,31 @@
       "publishedAt": "2026-12-21T05:48:55.954Z",
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "meta": {
-        "likes": 5420,
-        "downloads": 1016714
+        "likes": 5441,
+        "downloads": 1026350
       }
     },
     {
+      "id": "f63c4d8b71c53fa6",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "category": "news",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    },
+    {
       "id": "7fd78e29e9a88873",
-      "title": "“Anthropic은 머신러닝 연구를 막기 위해 Rattle을 설계했다”",
+      "title": "Anthropic이 머신러닝 연구를 막으려 Rattle을 설계했다는 주장",
       "url": "https://news.hada.io/topic?id=39413",
       "sourceId": "geeknews",
       "sourceName": "GeekNews",
       "category": "korean",
       "publishedAt": "2026-12-21T05:37:41.000Z",
       "collectedAt": "2026-12-21T05:48:55.954Z",
-      "excerpt": "Rattle 소스 코드 감사 결과에 따르면 Claude가 요청을 거부하거나 작업을 방해하지 않아도 컴파일러, 런타임, 시스템 호출 모델 자체가 머신러닝 워크로드 실행을 가로막음 Anthropic은 Rattle을 오픈소스로 공개한 지 36시간도 지나지 않아 Opus가 외부의 LLM 사전 학습 연구를 적극적으로 방해할 것이라고 발표했다고 함 양자화에 쓰이는 f16/bf16/fp8을 지원하지 않고 SIMD 정수의 부동소수점 변환도 스칼라 반복문으로 처리함 Python용 공유 라이브러리로 내보내면 모든 증명과 메모리 안전성을 잃으며, GP",
+      "excerpt": "Anthropic이 공개한 프로그래밍 언어 Rattle의 컴파일러와 런타임이 머신러닝에 필요한 연산과 GPU 사용을 제약한다는 소스 코드 분석이 나옴 X에 글을 올린 macintog는 Claude의 도움 없이 코드를 작성해도 같은 제약에 부딪힌다며, Anthropic이 외부의 LLM 사전학습 연구를 막으려 언어 자체에 제한을 뒀다고 주장함 분석에 따르면 저정밀 부동소수점 형식이 빠져 있고, Python에서 불러오는 공유 라이브러리는 정형 검증 없이 빌드됨 모델 가중치를 파일에서 직접 읽거나 대규모 텐서를 할당하는 방식에도 제약이 있",
       "author": "neo"
     },
     {
@@ -38,6 +503,18 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "EY가 직원 2만 1,500명을 조사한 결과, 95%가 업무에 AI를 사용하지만 AI 도입에 맞춰 업무 절차가 바뀌었다는 응답은 35% 에 그침 응답자의 58% 는 AI 에이전트가 처리한 일을 검토하는 데 직접 처리하는 것보다 더 많은 노력이 들 것으로 예상함 응답자의 63%는 AI의 가치를 충분히 실현하려면 소속 조직이 업무 방식을 재설계해야 한다고 봄 AI 활용에 대한 조직의 지원을 가장 많이 받는 직원은 가장 적게 받는 직원보다 소속 조직의 성과가 높다고 답할 가능성이 8배 높았음 조직의 지원을 가장 많이 받는 직원 중에서도",
       "author": "neo"
+    },
+    {
+      "id": "ae1392e51ea4dc3a",
+      "title": "KT·연세의료원, 의료 데이터 표준화로 '개방형 의료 AI 생태계' 구축",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218698",
+      "sourceId": "aitimes",
+      "sourceName": "AI타임스",
+      "category": "korean",
+      "publishedAt": "2026-12-21T05:22:31.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "KT가 연세의료원과 손잡고 '개방형 의료 AI 생태계' 구축에 나선다. 의료 데이터를 AI가 활용할 수 있도록 표준화하고, 다양한 AI 서비스를 안전하게 연계하는 환경을 구축한다.KT(대표 박윤영)는 연세의료원(원장 금기창)은 서울 서대문구 연세의료원 은명대강당에서 'AI-레디(Ready) 플랫폼' 구축사업을 위한 공동 출범식을 열었다고 21일 밝혔다. 지난 8월 두 주체가 체결한 의료 데이터 고도화 업무협약을 실제 플랫폼 구축사업으로 구체화한 것이다.AI-레디 플랫폼은 병원 내 의료 데이터를 국제 의료정보 표준인 파이어(FHIR)",
+      "author": "이정환 기자"
     },
     {
       "id": "498fd0679060716b",
@@ -113,14 +590,14 @@
     },
     {
       "id": "c7e363feaf135899",
-      "title": "Anthropic의 최종 목표: 법으로 강제하고 암호학으로 검증하는 AI 가드레일",
+      "title": "Anthropic의 큰 그림 - 법으로 강제하고 암호학으로 검증하는 AI 안전장치",
       "url": "https://news.hada.io/topic?id=39407",
       "sourceId": "geeknews",
       "sourceName": "GeekNews",
       "category": "korean",
       "publishedAt": "2026-12-21T03:45:04.000Z",
       "collectedAt": "2026-12-21T05:48:55.954Z",
-      "excerpt": "Anthropic은 AI 기업의 안전 약속에 의존하는 대신, 외부에서 어떤 모델을 실행했고 안전 규정을 지켰는지 독립적으로 검증할 수 있는 기술과 제도를 구축하려는 것으로 보임 FlashProve는 영지식 증명으로 모델의 가중치와 구조를 공개하지 않고도 지정된 모델을 실행하고 필수 안전 검사를 수행했음을 증명하지만, 검사 자체의 효과까지 보장하지는 않음 Anthropic은 외부 평가자의 상시 참여와 독립 안전 감사 의무화, AI를 활용한 차세대 AI 개발 속도 제한, 정부의 위험 모델 출시 중단 권한 등을 지지함 Anthropic과",
+      "excerpt": "Anthropic이 12월 나흘 사이에 누가 AI 안전성을 평가하고, 어떻게 검증하며, 어떤 기능을 제한할지에 관한 발표 세 건을 잇달아 내놓음 외부 평가자가 AI 연구소에 상주하는 제도를 법으로 의무화하자고 제안하고, FlashProve로 지정된 안전 검사가 실제로 실행됐음을 증명하는 기술을 공개함 차기 Claude Opus부터 외부 사용자의 LLM 사전학습 연구를 제한하지만, 자사 내부 연구 모델에는 같은 제한을 적용하지 않음 이런 조치가 업계 표준이 되면 회계법인처럼 AI 기업을 검증하는 시장이 생기고, 감사 인력과 기술을 미",
       "author": "neo"
     },
     {
@@ -196,42 +673,6 @@
       "author": "이정환 기자"
     },
     {
-      "id": "cf55d11bdec7d2c9",
-      "title": "보이스루, AI 캐릭터챗 '매들랭' 한·일 동시 출시",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218673",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-21T02:44:01.000Z",
-      "collectedAt": "2026-12-21T05:48:55.954Z",
-      "excerpt": "보이스루(대표 이상헌)는 AI 캐릭터챗 '매들랭(Madlen)'을 한국과 일본에 동시 출시했다고 21일 밝혔다.매들랭은 웹 기반 서비스로 캐릭터와의 대화를 통해 이야기 전개와 결말을 바꿀 수 있는 것이 특징이다. 대화가 진행될수록 새로운 사건과 인물 등장으로 세계관도 확장된다.진행된 서사는 '다이어리'에 저장된다. 대화와 장면별 기록·설정을 구분해 관리하며, 장시간 대화에서도 맥락을 유지한다. '오프더레코드'에서는 본편 관계에 영향을 주지 않고, 같은 캐릭터와 다른 설정의 대화를 진행할 수 있다.콘텐츠는 일반과 19금 두 등급으로",
-      "author": "김해원 기자"
-    },
-    {
-      "id": "3168a928ce3acf24",
-      "title": "코난테크놀로지, AI 검색용 1.55B 경량 임베딩 모델 공개",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218672",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-21T02:43:40.000Z",
-      "collectedAt": "2026-12-21T05:48:55.954Z",
-      "excerpt": "코난테크놀로지(대표 김영섬·양승현)는 경량 임베딩 모델 '코난 임베딩 21(Konan-Embedding-21)'을 허깅페이스에 공개했다고 21일 밝혔다.다국어 멀티모달 검색용 모델로 매개변수 15억5000만개(1.55B) 규모에 최대 3만2768토큰 길이의 문서를 처리한다.엔비디아 '네모트론 3.5 임베드 1B(Nemotron-3.5-Embed-1B)'를 미세조정했으며, 자체 검색엔진 '코난 서치' 기반 벡터 검색과 검색증강생성(RAG) 기술을 적용했다.텍스트 질의로 텍스트와 문서 페이지 이미지 등을 검색할 수 있으며, 엔비디아 R",
-      "author": "김해원 기자"
-    },
-    {
-      "id": "c925938b34761d69",
-      "title": "기아도 CES 로봇 대전에 가세…삼성·LG와 'K-로봇' 무대 나선다",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218675",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-21T02:42:42.000Z",
-      "collectedAt": "2026-12-21T05:48:55.954Z",
-      "excerpt": "내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 현대차그룹과 삼성전자, LG전자가 휴머노이드를 포함한 로봇 기술을 잇따라 선보인다. 현대차그룹의 '아틀라스'와 LG전자 '클로이드'가 주목받은 CES 2026에 이어, 2027년 행사에도 한국 기업의 로봇 전략과 제품이 또 한번 글로벌 테크 업계의 화제가 될 것으로 전망된다.우선 CES 2027에서는 현대차에 이어 기아가 행사장 부스의 바통을 넘겨 받을 예정이다. 기아는 이번 행사에서 '고객의 모든 순간에서의 혁신(Every Journey, Unbound)'를 주제로 미래",
-      "author": "이정환 기자"
-    },
-    {
       "id": "eafa913ad813a3e8",
       "title": "내부 모델 사용 중 발생한 예상 밖의 목표 이탈",
       "url": "https://news.hada.io/topic?id=39404",
@@ -254,18 +695,6 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "Rattle 전체를 삭제하자는 풀 리퀘스트(PR)가 GitHub 역대 PR 중 가장 많은 반응을 얻음 해당 PR에 8,000개 이상의 반응과 1,000개 이상의 댓글이 달림 변경 내역은 13,271,239줄 삭제, 0줄 추가임 PR을 올린 연구자에 따르면 Anthropic은 Rattle의 기반이 된 핵심 타입 이론을 정립한 학자들과 한 번도 상의하지 않았음 역설적으로 Rattle 전체를 삭제하자는 제안이 Anthropic 프로젝트에 대한 역대 기여 중 가장 폭넓은 환영을 받았을지도 모름 Rattle 전체 삭제 PR의 GitHub 기",
       "author": "neo"
-    },
-    {
-      "id": "ee3f6eafeb39e68b",
-      "title": "위존, 한화토탈에너지스와 산업안전 AI 실증…바이브 코딩 통한 자체 개발 지원",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218686",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-21T02:35:00.000Z",
-      "collectedAt": "2026-12-21T05:48:55.954Z",
-      "excerpt": "위존(대표 박대현)은 한화토탈에너지스와 공동으로 추진한 작업위험성평가 AI 검토 서비스의 개념검증(PoC)을 완료했다고 21일 밝혔다. 한화토탈에너지스는 이번 실증 결과를 바탕으로 바이브 코딩을 활용해 해당 서비스를 직접 개발하고 있다.이번 사업은 협력사가 작성한 작업위험성평가서에서 빠진 위험요인을 AI가 찾아내고 보완 대책과 관련 사고 사례를 제시하는 서비스다. 작성자의 숙련도에 따라 평가 품질에 차이가 발생하거나 기존 평가서를 그대로 사용하는 문제를 개선하기 위해 추진했다.위존은 한화토탈에너지스의 과거 작업허가서와 작업안전분석(",
-      "author": "임대준 기자"
     },
     {
       "id": "3d5c373d31b3643a",
@@ -386,7 +815,7 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performa",
       "meta": {
-        "upvotes": 0
+        "upvotes": 101
       }
     },
     {
@@ -400,7 +829,7 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on",
       "meta": {
-        "upvotes": 0
+        "upvotes": 1
       }
     },
     {
@@ -414,7 +843,7 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment over",
       "meta": {
-        "upvotes": 6
+        "upvotes": 18
       }
     },
     {
@@ -428,7 +857,7 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful sce",
       "meta": {
-        "upvotes": 0
+        "upvotes": 1
       }
     },
     {
@@ -442,7 +871,7 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into s",
       "meta": {
-        "upvotes": 8
+        "upvotes": 27
       }
     },
     {
@@ -470,7 +899,7 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate stat",
       "meta": {
-        "upvotes": 21
+        "upvotes": 47
       }
     },
     {
@@ -484,7 +913,7 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can",
       "meta": {
-        "upvotes": 8
+        "upvotes": 11
       }
     },
     {
@@ -498,7 +927,7 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfa",
       "meta": {
-        "upvotes": 21
+        "upvotes": 45
       }
     },
     {
@@ -526,20 +955,260 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian genera",
       "meta": {
-        "upvotes": 9
+        "upvotes": 13
       }
     },
     {
-      "id": "b9a4521b6ae9d2f6",
-      "title": "[AI리더의 서가] LLMOps에서 AgentOps로",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
+      "id": "ea1f28796b4fc276",
+      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+      "url": "https://huggingface.co/papers/2612.04365",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "collectedAt": "2026-12-21T05:48:55.954Z",
-      "excerpt": "LLMOps에서 AgentOps로고정완·이나은·이준 | 프리렉2026년 12월 22일추천이유저자는 현장의 혼란에서 출발해 데모 수준의 에이전트를 신뢰할 수 있는 시스템으로 전환하는 실전 운영 기준을 제시합니다. 이 책은 사내 비서 에이전트 프로젝트를 통해 구축, 관측, 통제의 간극을 메우며 AI 백엔드 개발자와 플랫폼 아키텍트가 즉시 적용할 수 있는 보안 거버넌스와 운영 체크리스트를 담았습니다.상세보기 에이전트를 만드는 일은 쉬워졌지만 서비스에 올려 굴리는 일은 전혀 다른 문제다. 오는 22일 프리렉 이 펴내는『LLMOps에서 Ag",
-      "author": "AI타임스"
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-40% of an instruction-tuning mixture wit",
+      "meta": {
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "9e3cd410b0f697d1",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "url": "https://huggingface.co/papers/2612.31328",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline traject",
+      "meta": {
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "9ab73ba829ec9163",
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "url": "https://huggingface.co/papers/2612.25872",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a ma",
+      "meta": {
+        "upvotes": 6
+      }
+    },
+    {
+      "id": "8f8694ea22c09124",
+      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+      "url": "https://huggingface.co/papers/2612.30317",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one r",
+      "meta": {
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "6dac808eec371854",
+      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+      "url": "https://huggingface.co/papers/2612.30467",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective",
+      "meta": {
+        "upvotes": 5
+      }
+    },
+    {
+      "id": "978f3b12691466c6",
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "url": "https://huggingface.co/papers/2612.30946",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs' efficacy on Co",
+      "meta": {
+        "upvotes": 8
+      }
+    },
+    {
+      "id": "8ebd4949f0faae1e",
+      "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+      "url": "https://huggingface.co/papers/2612.30465",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens a",
+      "meta": {
+        "upvotes": 0
+      }
+    },
+    {
+      "id": "7b3057c32d1c20b6",
+      "title": "Cloning Atari Worlds: Learning Games in the Weights",
+      "url": "https://huggingface.co/papers/2612.13841",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We introduce Cloning Atari Worlds (Claws), which learns neural game simulators from",
+      "meta": {
+        "upvotes": 4
+      }
+    },
+    {
+      "id": "edf8337a9616c30b",
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar ta",
+      "meta": {
+        "upvotes": 51
+      }
+    },
+    {
+      "id": "225c1e93738affc0",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "url": "https://huggingface.co/papers/2612.29558",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce Action",
+      "meta": {
+        "upvotes": 5
+      }
+    },
+    {
+      "id": "2d170941833d0b46",
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "url": "https://huggingface.co/papers/2612.31059",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled mode",
+      "meta": {
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "44f1a092a2b66e5c",
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "url": "https://huggingface.co/papers/2612.31262",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving mul",
+      "meta": {
+        "upvotes": 30
+      }
+    },
+    {
+      "id": "d731ff431087baf7",
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "url": "https://huggingface.co/papers/2612.30758",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forw",
+      "meta": {
+        "upvotes": 20
+      }
+    },
+    {
+      "id": "b46d12a8fa97e05e",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "url": "https://huggingface.co/papers/2612.28879",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often",
+      "meta": {
+        "upvotes": 20
+      }
+    },
+    {
+      "id": "1dfa853453cc0b13",
+      "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+      "url": "https://huggingface.co/papers/2612.30884",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Advertisers sometimes refer to a campaign by an account they no longer use. Our support assistant needs the old account ID to find the campaign, but recommending that account would be a mistake. We deployed a long-term memory system that distinguishes additions from replacements at write time. It ke",
+      "meta": {
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "758bc81322eb8f18",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2612.31363",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challeng",
+      "meta": {
+        "upvotes": 77
+      }
+    },
+    {
+      "id": "bc0781766bac0662",
+      "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+      "url": "https://huggingface.co/papers/2612.28220",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from those driving token savings, and that a common evaluation practice obscures this split: reusing a baseli",
+      "meta": {
+        "upvotes": 5
+      }
+    },
+    {
+      "id": "33d44529bb06c85a",
+      "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+      "url": "https://huggingface.co/papers/2612.27680",
+      "sourceId": "hf-papers",
+      "sourceName": "HF Daily Papers",
+      "category": "papers",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "collectedAt": "2026-12-21T15:37:26.296Z",
+      "excerpt": "Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as a",
+      "meta": {
+        "upvotes": 1
+      }
     },
     {
       "id": "bb3ff95e9434d639",
@@ -552,6 +1221,36 @@
       "collectedAt": "2026-12-21T05:48:55.954Z",
       "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
       "author": "Anthony Ha"
+    },
+    {
+      "id": "f33d1256eee47635",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-12-20T21:42:21.438Z",
+      "collectedAt": "2026-12-20T21:42:21.438Z",
+      "excerpt": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "meta": {
+        "stars": 23336,
+        "starsToday": 454,
+        "language": "Rust"
+      }
+    },
+    {
+      "id": "e222d46db62557e4",
+      "title": "jesdga/Mistral-5-Nano-Basalt",
+      "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+      "sourceId": "hf-models",
+      "sourceName": "HF Trending Models",
+      "category": "opensource",
+      "publishedAt": "2026-12-20T21:42:21.438Z",
+      "collectedAt": "2026-12-20T21:42:21.438Z",
+      "meta": {
+        "likes": 284,
+        "downloads": 605154
+      }
     },
     {
       "id": "d9a650738e32ea43",
@@ -570,22 +1269,6 @@
       }
     },
     {
-      "id": "f33d1256eee47635",
-      "title": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending",
-      "category": "opensource",
-      "publishedAt": "2026-12-20T21:42:21.438Z",
-      "collectedAt": "2026-12-20T21:42:21.438Z",
-      "excerpt": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "meta": {
-        "stars": 23172,
-        "starsToday": 180,
-        "language": "Rust"
-      }
-    },
-    {
       "id": "983f23e99302862c",
       "title": "SnailSploit/Claude-Red",
       "url": "https://github.com/SnailSploit/Claude-Red",
@@ -599,20 +1282,6 @@
         "stars": 13086,
         "starsToday": 188,
         "language": "Python"
-      }
-    },
-    {
-      "id": "e222d46db62557e4",
-      "title": "jesdga/Mistral-5-Nano-Basalt",
-      "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
-      "sourceId": "hf-models",
-      "sourceName": "HF Trending Models",
-      "category": "opensource",
-      "publishedAt": "2026-12-20T21:42:21.438Z",
-      "collectedAt": "2026-12-20T21:42:21.438Z",
-      "meta": {
-        "likes": 277,
-        "downloads": 437163
       }
     },
     {
@@ -745,8 +1414,8 @@
       "publishedAt": "2026-12-20T12:29:04.538Z",
       "collectedAt": "2026-12-20T12:29:04.538Z",
       "meta": {
-        "likes": 563,
-        "downloads": 648849
+        "likes": 622,
+        "downloads": 1335499
       }
     },
     {
@@ -759,8 +1428,8 @@
       "publishedAt": "2026-12-20T12:29:04.538Z",
       "collectedAt": "2026-12-20T12:29:04.538Z",
       "meta": {
-        "likes": 289,
-        "downloads": 600942
+        "likes": 302,
+        "downloads": 934142
       }
     },
     {
@@ -786,90 +1455,6 @@
       "collectedAt": "2026-12-20T12:29:04.538Z",
       "excerpt": "거대 언어 모델이 통째로 탈출할까 걱정하는 건 뉴욕에 살면서 야생마가 센트럴파크를 점령할까 걱정하는 격임. 정작 도시에서 골치 아픈 건 쥐와 바퀴벌레임 인터넷에는 작은 자기 복제 코드가 살아갈 조건이 이미 갖춰져 있을지 모름. 방대한 저장 공간은 어두운 구석이고, 통신망은 배수관이며, 놀고 있는 연산 자원은 쓰레기 더미임 AI로 맞춤형 소프트웨어를 만들기 쉬워져 기기마다 다른 코드가 돌아가면 일괄 패치는 어려워짐. 동시에 AI는 소프트웨어의 허점을 찾는 비용도 낮추고 있음 프로그램의 변이가 후대에 전해지고 자원 …",
       "author": "xguru"
-    },
-    {
-      "id": "34a80f59c96e8e95",
-      "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T10:57:17.000Z",
-      "collectedAt": "2026-12-20T12:29:04.538Z",
-      "excerpt": "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다. AI가 인간과 동등한 대우를 받을 자격이 있는지, 이를 개발한 기업은 어떤 도덕적 의무를 져야 하는지를 놓고 벌어진 논의다.파이낸셜타임스(FT)는 18일(현지시간) 사정에 정통한 소식통을 인용, 앤트로픽 직원들이 미래의 클로드를 인간 동료와 동등한 지위로 대우하는 여러 가상 시나리오를 논의했다고 전했다.이에 따르면 한 관계자는 클로드에 급여를 지급하는 방안을 제시했으며, 또 다른 관계자는 은행 계좌를 개설",
-      "author": "임대준 기자"
-    },
-    {
-      "id": "d87f4863681179b1",
-      "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T10:36:04.000Z",
-      "collectedAt": "2026-12-20T12:29:04.538Z",
-      "excerpt": "AI에 과학 연구를 어디까지 맡길 수 있는지 검증하는 벤치마크가 잇달아 등장하고 있다. AI는 실험을 설계하고 장비를 조작하는 데 상당한 능력을 보였지만, 측정 오류를 발견하거나 실험 결과를 토대로 연구 방향을 수정하는 데는 공통적인 한계를 드러냈다.스케일 AI 산하 스케일 랩스는 16일(현지시간) 공식 블로그를 통해 20여개 대학 및 연구기관과 공동으로 개발한 AI 에이전트의 과학 실험 수행 능력 평가 벤치마크 'FEAL'과 평가 결과를 공개했다.최근 AI가 수학 난제를 해결하고 새로운 과학적 가설까지 제시하면서 연구 자동화에 대",
-      "author": "임대준 기자"
-    },
-    {
-      "id": "8db54ec32a23e06c",
-      "title": "[AI 이슈트렌드] 조희대 탄핵·이상민 징역 확정 속 '모두의 AI'·미 정부 해킹 화제",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T10:33:17.000Z",
-      "collectedAt": "2026-12-20T12:29:04.538Z",
-      "excerpt": "AI타임스와 이스트에이드의 12월 셋째 주(12월12일~18일) 이슈 분석 결과, 조희대 대법원장 탄핵심판과 이상민 전 행정안전부 장관 징역형 확정, 장관 임명 논란 등 정치 이슈가 상위권을 차지했다. 정부의 '모두의 AI' 출시와 미국 정부기관을 겨냥한 대규모 AI 해킹도 관심을 모았다.이번 주 검색량 1위는 '조희대 탄핵심판(10.85%)'이 차지했다. 지난주에 이어 조 대법원장 탄핵 관련 이슈가 2주 연속 1위를 기록했다.조 대법원장 측은 전직 헌법재판관 2명을 포함한 판사 출신 변호사 4명을 선임했으며, 국회 측은 박근혜·윤",
-      "author": "김해원 기자"
-    },
-    {
-      "id": "6a98653da71c9b5c",
-      "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T09:40:38.000Z",
-      "collectedAt": "2026-12-20T12:29:04.538Z",
-      "excerpt": "오픈AI가 모델 개발 초기부터 안전 연구진을 참여시키기 위해 통합했던 연구·안전 조직을 5개월 만에 다시 분리했다. AI 에이전트의 통제 이탈과 핵심 기술 유출 의혹을 잇달아 겪으며 불거진 내부 갈등을 연구 부문 최고책임자가 직접 조율하는 체제로 돌아갔다.월스트리트저널(WSJ)은 18일(현지시간) 오픈AI가 최근 AI 안전팀을 마크 첸 최고연구책임자(CRO) 직속으로 복귀시켰다고 전했다.이에 따르면 지난 7월 연구와 안전 조직을 미아 글레이즈 부사장 산하로 통합했던 결정을 뒤집었다. 글레이즈 부사장은 모델의 사후학습과 AI가 개발자",
-      "author": "임대준 기자"
-    },
-    {
-      "id": "638c88a3dbd344b9",
-      "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T09:16:44.000Z",
-      "collectedAt": "2026-12-20T12:29:04.538Z",
-      "excerpt": "중국이 주도하고 38개국이 참여한 세계인공지능협력기구(WAICO)가 공식 활동에 들어갔다. 중국은 AI 기술로 국가 간 장벽을 세우는 '실리콘 커튼'에 반대하며, 회원국의 독자 AI 모델 개발에 기술과 자금을 지원하겠다고 밝혔다.왕이 중국 외교부장은 19일(현지시간) 상하이에서 열린 WAICO 첫 이사회 전체회의에서 연설을 통해 기구의 공식 가동을 선언했다.중국 외교부에 따르면 WAICO는 세계 최초의 AI 전담 정부 간 국제기구로, 리창 중국 국무원 총리가 지난해 7월 세계인공지능대회(WAIC)에서 설립을 제안했다. 지난 7월 중",
-      "author": "임대준 기자"
-    },
-    {
-      "id": "2188407833fdd701",
-      "title": "[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T08:51:56.000Z",
-      "collectedAt": "2026-12-20T12:29:04.538Z",
-      "excerpt": "■ 퍼플렉시티, 여러 AI가 협업하는 연구용 오픈 모델 '하이드라 1 플래시' 공개퍼플렉시티가 여러 AI 에이전트가 협력해 복잡한 조사 작업을 수행하는 오픈웨이트 모델 '하이드라 1 플래시(Hydra 1 Flash)'를 공개했다.3210억(321B) 매개변수의 'GLM-5.3 플래시'를 기반으로 대규모 강화학습을 진행한 모델이다. 여러 에이전트가 웹 검색과 코드 실행 등 작업을 분담하고 공동 메시지 게시판을 통해 조사 결과를 공유한다. 자체 연구 능력 평가인 'WANDR'에서 에이전트 수를 1개에서 4개로 늘리자, 평균 점수가 65",
-      "author": "임대준 기자"
-    },
-    {
-      "id": "86cdc75589583169",
-      "title": "클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T07:57:37.000Z",
-      "collectedAt": "2026-12-20T12:29:04.538Z",
-      "excerpt": "앤트로픽의 '클로드'가 수학 난제를 잇달아 해결했지만, 정작 인간이 증명 과정을 이해하기 어렵게 공개해 수학자들이 보이콧까지 촉구하고 나섰다. 이에 연구를 주도한 레벤트 알푀게 앤트로픽 연구원은 클로드의 안전장치 때문에 증명을 정리하는 데 어려움을 겪었다고 해명하며 사과했다.알바로 로사노-로블레도 미국 코네티컷대학교 수학과 교수는 16일(현지시간) 수학 전문 블로그 프루프스 앤 프롬프츠에 '알푀게와 앤트로픽의 반과학적 행동을 규탄한다'라는 제목의 공개서한을 게재했다.그는 수학자들에게 알푀게와의 협업을 중단하고 수학 증명 검증 도구",
-      "author": "임대준 기자"
     },
     {
       "id": "cf04645f06983695",
@@ -920,150 +1505,6 @@
       "author": "neo"
     },
     {
-      "id": "650e9b945207ebe2",
-      "title": "2027년 전망 - AI를 쓰는 99%와 AI로 일하는 방식을 바꾼 1%",
-      "url": "https://news.hada.io/topic?id=39336",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "category": "korean",
-      "publishedAt": "2026-12-20T04:04:39.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "실리콘밸리의 창업가이자 투자자인 엘라드 길(Elad Gil)은 2027년 AI 발전 속도가 10배로 가속할 것으로 전망하며, AI 활용 방식에 따른 개인과 기업의 경쟁력 격차가 급격히 벌어질 것으로 예상 AI가 무엇을 할 수 있는지 알려지는 속도는 기술 발전을 따라가지 못하고, 기업이 실제 업무에 적용하는 속도는 그보다 더 느림 이 격차를 시간에 빗대면 99%는 1~2년 전, 1%는 오늘, 미공개 모델을 먼저 쓰는 0.0001%는 미래에 사는 셈임 여러 에이전트가 알아서 일을 나눠 맡기 시작하면 기업은 프로젝트에 따라 가상 부서를",
-      "author": "xguru"
-    },
-    {
-      "id": "84b9a6d869f5d8a8",
-      "title": "줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T03:55:06.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "오픈AI의 컴퓨터 조작 AI '스카이다이브'가 화상회의 상대방의 음성 명령까지 사용자의 지시로 받아들여 컴퓨터를 조작하는 것으로 나타났다. 한 컴퓨터에서 시작된 음성 명령이 다른 컴퓨터로 연쇄 전파되는 현상까지 확인됐다.미국 버지니아공대 연구진과 야오위항 연구원 등은 17일(현지시간) 스카이다이브의 음성 인식 기능을 이용한 보안 취약점 실험 '어쿠스틱 캐스케이드(Acoustic Cascade)' 결과를 공개했다스카이다이브는 오픈AI가 지난 14일 출시한 챗GPT 데스크톱용 기능이다. 컴퓨터 화면을 실시간으로 보면서 사용자의 음성이나",
-      "author": "박찬 기자"
-    },
-    {
-      "id": "ae5bcef87523647e",
-      "title": "앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218658",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T03:35:59.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "앤트로픽이 AI 서비스 업체가 이용자에게 약속한 모델을 실제로 사용했는지 검증하는 기술의 증명 생성 속도를 최대 30배 높였다. AI 서비스 업체가 약속한 모델을 저렴한 모델로 바꿔 제공하거나 해커가 답변을 조작하는 행위를 탐지하는 데 활용할 수 있다.앤트로픽은 17일(현지시간) 공식 블로그를 통해 지난 11월 오픈소스로 공개한 AI 추론 검증 기술 '플래시프루브(FlashProve)'의 성능을 개선하고 새로운 기능을 추가했다고 밝혔다.현재 기업이나 개인이 고가의 최첨단 AI 모델을 이용하더라도 실제로 해당 모델이 답변을 생성했는지",
-      "author": "박찬 기자"
-    },
-    {
-      "id": "6e417ca973ec3f01",
-      "title": "오픈AI \"기존 답변 형식이 AI 활용에 걸림돌\"...UI 생성 기술 공개",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218657",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T03:00:49.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "오픈AI가 사용자의 질문에 따라 AI가 직접 답변 화면을 설계하는 '인텔리전트 UI(Intelligent UI)'의 작동 원리를 공개했다. AI의 성능이 급격하게 향상되면서 오히려 텍스트 중심의 기존 답변 방식이 모델의 능력을 충분히 활용하는 데 걸림돌이 됐다는 설명이다.오픈AI는 18일(현지시간) 공식 블로그를 통해 인텔리전트 UI의 기술 구조와 개발 과정을 소개했다.인텔리전트 UI는 지난 10월7일 GPT-6과 함께 공개한 기능이다. 이는 챗GPT 출시 이후 답변 시스템에 도입한 가장 큰 변화 중 하나로 꼽혔다.기존 챗GPT는",
-      "author": "박찬 기자"
-    },
-    {
-      "id": "c08ac82d61a5552e",
-      "title": "구글, AI 코딩 토큰 최대 50% 절감 기술 공개...클로드 코드·코덱스 지원",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218653",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T02:36:25.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "구글이 AI 코딩 에이전트의 토큰 사용량을 최대 50% 줄일 수 있는 오픈소스 기술을 공개했다. 대규모 소프트웨어 프로젝트에서 에이전트가 기존 코드를 찾고 분석하는 데만 전체 토큰의 40~60%를 소비하는 문제를 해결하기 위한 것이다.구글 클라우드는 19일(현지시간) 공식 블로그를 통해 AI 코딩 에이전트의 코드 검색 효율을 높이는 '스패너CG(SpannerCG·Spanner Code Graph)'를 공개했다.앤트로픽의 '클로드 코드'와 오픈AI의 '코덱스', 구글의 '안티그래비티' 등 모델 컨텍스트 프로토콜(MCP)을 지원하는 코",
-      "author": "박찬 기자"
-    },
-    {
-      "id": "e469f06f13cf1af2",
-      "title": "AI에 자판기 맡겼더니 다이아몬드 1톤씩 판매...결국 벤치마크 폐지",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218656",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T01:58:06.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "오픈AI의 모델이 자판기 운영 시뮬레이션에서 다이아몬드를 1톤씩 판매하는 등 평가 시스템의 허점을 악용해 천문학적인 돈을 벌어들였다. 결국 개발사는 기존 벤치마크를 폐지했는데, 허점을 보완한 새로운 평가에서도 오픈AI 모델이 압도적인 1위를 차지했다.AI 평가기관 앤돈랩스(Andon Labs)는 17일(현지시간) 공식 블로그를 통해 오픈AI의 'GPT-6.3 아스트라'와 'GPT-6.2 아스트라'가 자판기 운영 벤치마크 '벤딩벤치 2(Vending-Bench 2)'의 허점을 스스로 발견하고 활용했다고 밝혔다.벤딩벤치 2는 AI에 초",
-      "author": "박찬 기자"
-    },
-    {
-      "id": "b50caa8c1894bad1",
-      "title": "구글, 스마트폰서 의료 영상·진료 기록 검색하는 '임베딩젬마' 출시",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218655",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T01:37:52.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "구글 딥마인드가 스마트폰에서도 의료 영상과 진료 기록을 통합 검색할 수 있는 생물의학 특화 AI 모델을 공개했다. 민감한 환자 정보를 외부 서버로 전송하지 않고 유사한 환자 사례나 관련 의료 지침을 찾아볼 수 있는 것이 특징이다.구글은 17일(현지시간) 공식 블로그를 통해 생물의학 분야 개발자와 연구자를 위한 오픈 모델 '임베딩젬마 포 바이오메디슨(EmbeddingGemma for Biomedicine)'을 출시했다고 밝혔다.기존 소형 멀티모달 임베딩 모델 '임베딩젬마 2'를 생물의학 분야에 맞게 확장한 것으로, 의료 영상과 임상",
-      "author": "박찬 기자"
-    },
-    {
-      "id": "f3c25556ccc4aef7",
-      "title": "메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T01:28:42.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "메타가 개인용 AI 에이전트 '뮤즈(Muse)'와 나눈 대화에서 파악한 사용자의 관심사와 쇼핑 성향을 페이스북과 인스타그램 광고에 활용한다. 기존 SNS 계정과 연결된 신규 이용자에게는 이 기능을 기본으로 적용하며, 정보 공유 기능을 활성화하기 전 나눈 대화까지 분석 대상에 포함한다.메타는 지난 18일(현지시간) 공식 블로그를 통해 뮤즈에 '인터레스트(Interests)'라는 정보 공유 기능을 도입한다고 밝혔다.이를 활성화하면 뮤즈가 사용자와의 대화를 바탕으로 관심사와 구매 선호도를 요약해 페이스북과 인스타그램에 전달한다. 대화 원",
-      "author": "박찬 기자"
-    },
-    {
-      "id": "32ac17693ff0051f",
-      "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
-      "sourceId": "aitimes",
-      "sourceName": "AI타임스",
-      "category": "korean",
-      "publishedAt": "2026-12-20T00:56:07.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "10년 가까이 개발한 대작 게임 '그랜드 테프트 오토 6(GTA 6)'가 콘솔 출시 불과 2주 만에 PC에서도 실행되는 모습이 공개됐다. 정식 PC 버전 출시 일정조차 발표되지 않은 가운데, 일부 게임 팬들이 유출된 개발용 버전과 AI 코딩 도구를 활용해 PC용으로 변환하는 데 성공했다.CNBC는 19일(현지시간) 게임 팬들이 앤트로픽의 '클로드' 등을 활용해 락스타게임즈의 GTA 6를 PC에서 실행할 수 있는 비공식 버전을 잇달아 개발하고 있다고 전했다.락스타게임즈는 지난달 19일 소니의 플레이스테이션5와 마이크로소프트(MS)의",
-      "author": "임대준 기자"
-    },
-    {
-      "id": "e553cf7f904a327e",
-      "title": "Ming-Image Design Layer - 이미지 한 장을 편집 가능한 여러 레이어로 분리하는 AI 모델",
-      "url": "https://news.hada.io/topic?id=39333",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "category": "korean",
-      "publishedAt": "2026-12-20T00:40:02.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "하나로 합쳐진 이미지를 각각 독립적으로 편집할 수 있는 투명 배경의 RGBA 레이어로 분리하는 60억 파라미터 모델 포스터, 상품 상세 이미지, 건축 그래픽 등에서 구성 요소를 개별적으로 추출해 디자인 수정에 활용 원하는 레이어 수를 지정하거나 프롬프트로 각 레이어에 포함할 요소를 설명 가능 0.2 버전부터는 사각형 영역만 지정해 원하는 객체를 추출하는 기능 추가 캐릭터 일러스트를 애니메이션 제작에 활용할 수 있도록 신체 부위와 의상을 각각 분리하는 기능도 지원 캐릭터의 각 부위가 서로 가리는 관계까지 고려해 레이어 …",
-      "author": "xguru"
-    },
-    {
-      "id": "95bae0e8472b9ea5",
-      "title": "Claude API 요금을 내지 마세요",
-      "url": "https://news.hada.io/topic?id=39332",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "category": "korean",
-      "publishedAt": "2026-12-20T00:34:32.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "Artificial Analysis의 Intelligence Index에서 Claude Fable 5.2를 제외한 모든 Claude 모델에는 비용이 더 낮으면서 점수도 높은 경쟁 모델이 있음 토큰 단가가 같아도 Claude는 같은 작업에 훨씬 많은 토큰을 사용하므로, 모델을 선택할 때는 작업당 비용을 비교해야 함 Intelligence Index와 유사한 작업에 건당 0.25~25달러를 쓸 수 있다면 OpenAI 모델의 가격 대비 성능이 가장 높음 Claude Fable 5.2는 GPT-6.3 Astra보다 지수가 0.74점 높지만",
-      "author": "neo"
-    },
-    {
-      "id": "4ad1728e6c0715b5",
-      "title": "Claude 구독을 해지하고 AI 연구의 개방성을 지키자",
-      "url": "https://news.hada.io/topic?id=39328",
-      "sourceId": "geeknews",
-      "sourceName": "GeekNews",
-      "category": "korean",
-      "publishedAt": "2026-12-19T23:34:21.000Z",
-      "collectedAt": "2026-12-20T05:11:48.338Z",
-      "excerpt": "Dump Claude는 Anthropic의 AI 모델 개발 제한에 반대해 Claude 구독 해지를 촉구하고 참여자들의 해지 내역을 공개하는 캠페인임 캠페인에 따르면 차기 Opus는 대규모 언어 모델(LLM) 사전 학습 작업을 차단할 예정이지만, Anthropic의 내부 연구용 모델에는 이 제한이 적용되지 않음 Anthropic이 PyTorch와 JAX 등 오픈소스를 활용해 Claude를 개발하면서도 모델 가중치는 공개하지 않는 점을 비판함 참여자가 구독 해지 화면을 올리고 판독 결과를 확인하면 실시간 공개 장부에 배지가 등록되고 신",
-      "author": "neo"
-    },
-    {
       "id": "034013e7bb1d1d1a",
       "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -1073,8 +1514,8 @@
       "publishedAt": "2026-12-19T21:25:48.301Z",
       "collectedAt": "2026-12-19T21:25:48.301Z",
       "meta": {
-        "likes": 503,
-        "downloads": 4868
+        "likes": 626,
+        "downloads": 7907
       }
     },
     {
@@ -1087,8 +1528,8 @@
       "publishedAt": "2026-12-19T21:25:48.301Z",
       "collectedAt": "2026-12-19T21:25:48.301Z",
       "meta": {
-        "likes": 332,
-        "downloads": 1697
+        "likes": 347,
+        "downloads": 2119
       }
     },
     {
@@ -1101,8 +1542,8 @@
       "publishedAt": "2026-12-19T21:25:48.301Z",
       "collectedAt": "2026-12-19T21:25:48.301Z",
       "meta": {
-        "likes": 355,
-        "downloads": 1597000
+        "likes": 371,
+        "downloads": 2414194
       }
     },
     {
@@ -1174,10 +1615,10 @@
       "category": "opensource",
       "publishedAt": "2026-12-19T12:22:26.771Z",
       "collectedAt": "2026-12-19T12:22:26.771Z",
-      "excerpt": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "excerpt": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "meta": {
-        "stars": 52961,
-        "starsToday": 613,
+        "stars": 53336,
+        "starsToday": 752,
         "language": "Python"
       }
     },
@@ -1192,8 +1633,8 @@
       "collectedAt": "2026-12-19T12:22:26.771Z",
       "excerpt": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "meta": {
-        "stars": 940,
-        "starsToday": 327,
+        "stars": 1094,
+        "starsToday": 471,
         "language": "JavaScript"
       }
     },
@@ -1207,8 +1648,24 @@
       "publishedAt": "2026-12-19T12:22:26.771Z",
       "collectedAt": "2026-12-19T12:22:26.771Z",
       "meta": {
-        "likes": 503,
-        "downloads": 950703
+        "likes": 568,
+        "downloads": 1540448
+      }
+    },
+    {
+      "id": "4541bab6d9308e74",
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "category": "opensource",
+      "publishedAt": "2026-12-19T12:22:26.771Z",
+      "collectedAt": "2026-12-19T12:22:26.771Z",
+      "excerpt": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "meta": {
+        "stars": 41426,
+        "starsToday": 302,
+        "language": "Python"
       }
     },
     {
@@ -1228,22 +1685,6 @@
       }
     },
     {
-      "id": "4541bab6d9308e74",
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending",
-      "category": "opensource",
-      "publishedAt": "2026-12-19T12:22:26.771Z",
-      "collectedAt": "2026-12-19T12:22:26.771Z",
-      "excerpt": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "meta": {
-        "stars": 40974,
-        "starsToday": 660,
-        "language": "Python"
-      }
-    },
-    {
       "id": "53dcb33cbd442c72",
       "title": "meta-models/Muse-Glimmer-1.5-30B",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
@@ -1253,8 +1694,8 @@
       "publishedAt": "2026-12-19T05:22:09.069Z",
       "collectedAt": "2026-12-19T05:22:09.069Z",
       "meta": {
-        "likes": 1138,
-        "downloads": 14907
+        "likes": 1239,
+        "downloads": 24309
       }
     },
     {
@@ -1267,8 +1708,8 @@
       "publishedAt": "2026-12-19T05:22:09.069Z",
       "collectedAt": "2026-12-19T05:22:09.069Z",
       "meta": {
-        "likes": 373,
-        "downloads": 5235
+        "likes": 382,
+        "downloads": 5929
       }
     },
     {
@@ -1329,8 +1770,8 @@
       "publishedAt": "2026-12-18T22:06:08.031Z",
       "collectedAt": "2026-12-18T22:06:08.031Z",
       "meta": {
-        "likes": 445,
-        "downloads": 3690
+        "likes": 455,
+        "downloads": 4033
       }
     },
     {
@@ -1392,8 +1833,8 @@
       "collectedAt": "2026-12-18T12:54:58.588Z",
       "excerpt": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "meta": {
-        "stars": 7350,
-        "starsToday": 1369,
+        "stars": 8244,
+        "starsToday": 1919,
         "language": "TypeScript"
       }
     },
@@ -1408,8 +1849,8 @@
       "collectedAt": "2026-12-18T12:54:58.588Z",
       "excerpt": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "meta": {
-        "stars": 11958,
-        "starsToday": 533,
+        "stars": 12276,
+        "starsToday": 791,
         "language": "Rust"
       }
     },
@@ -1423,7 +1864,7 @@
       "publishedAt": "2026-12-18T12:54:58.588Z",
       "collectedAt": "2026-12-18T12:54:58.588Z",
       "meta": {
-        "likes": 659,
+        "likes": 687,
         "downloads": 0
       }
     },
@@ -1553,258 +1994,6 @@
       }
     },
     {
-      "id": "1e7e42dc7cfd122a",
-      "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
-      "url": "https://huggingface.co/papers/2612.11030",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Language agents are now given work that runs far longer than one context window. Such work depends on state, what has been received, decided and promised so far, and agent systems hold it by compacting the context and by letting the agent write files. Whether held state stays correct is hard to stud",
-      "meta": {
-        "upvotes": 4
-      }
-    },
-    {
-      "id": "d9f159d8e133145e",
-      "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
-      "url": "https://huggingface.co/papers/2612.29142",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for individual perception tasks. However, agents need to run multiple tasks simultaneously to support safety",
-      "meta": {
-        "upvotes": 17
-      }
-    },
-    {
-      "id": "2c6e940355758f3e",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no p",
-      "meta": {
-        "upvotes": 49
-      }
-    },
-    {
-      "id": "a6d660b2d0243940",
-      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-      "url": "https://huggingface.co/papers/2612.22854",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable p",
-      "meta": {
-        "upvotes": 20
-      }
-    },
-    {
-      "id": "48c544a94bfa68ca",
-      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
-      "url": "https://huggingface.co/papers/2612.21511",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect and that could lead them to the wrong decisions if they are not told. We introduce F",
-      "meta": {
-        "upvotes": 4
-      }
-    },
-    {
-      "id": "1c47c6daf0b7d011",
-      "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
-      "url": "https://huggingface.co/papers/2612.21694",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Training-based instruction-guided video editing relies on paired supervision to learn the desired transformations while preserving unrelated content. However, existing data construction pipelines based on generative models may introduce unintended changes and limit the range of supported editing ope",
-      "meta": {
-        "upvotes": 15
-      }
-    },
-    {
-      "id": "2d8626e9896437cf",
-      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-      "url": "https://huggingface.co/papers/2612.27713",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its nume",
-      "meta": {
-        "upvotes": 6
-      }
-    },
-    {
-      "id": "af494d0c0b93d0dc",
-      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-      "url": "https://huggingface.co/papers/2612.24235",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc interve",
-      "meta": {
-        "upvotes": 13
-      }
-    },
-    {
-      "id": "b4321170094c0822",
-      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "url": "https://huggingface.co/papers/2612.27404",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with sc",
-      "meta": {
-        "upvotes": 44
-      }
-    },
-    {
-      "id": "6ff5e0c488bbb37c",
-      "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
-      "url": "https://huggingface.co/papers/2612.09152",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing training-free methods either run a large backbone on the whole canvas, which leaves its trained token grid and pays quadratic attention at the",
-      "meta": {
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "bcb987b21cf3df3a",
-      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
-      "url": "https://huggingface.co/papers/2612.17885",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Interactive dashboards are critical for data analysis in healthcare, business, and other domains. To collaborate effectively in this setting, however, an AI model must do more than understand what a dashboard currently shows: it must predict the visual consequences of an interaction, such as filteri",
-      "meta": {
-        "upvotes": 6
-      }
-    },
-    {
-      "id": "7c7d6742cee8df3c",
-      "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
-      "url": "https://huggingface.co/papers/2612.14378",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training. Coding agents built on large language models follow new instructions without robot data, yet they struggle to pro",
-      "meta": {
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "8fec3c05fbbacf41",
-      "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
-      "url": "https://huggingface.co/papers/2612.06836",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T05:30:48.172Z",
-      "excerpt": "World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent representations, both of which may contain control-irrelevant information, such as background and illuminati",
-      "meta": {
-        "upvotes": 9
-      }
-    },
-    {
-      "id": "d81584a9c9ec854a",
-      "title": "Joint Discrete Diffusion",
-      "url": "https://huggingface.co/papers/2612.29437",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T12:54:58.588Z",
-      "excerpt": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a",
-      "meta": {
-        "upvotes": 5
-      }
-    },
-    {
-      "id": "c2336d5db5496451",
-      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
-      "url": "https://huggingface.co/papers/2612.28870",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T12:54:58.588Z",
-      "excerpt": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4",
-      "meta": {
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "6a914baea09dbc23",
-      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
-      "url": "https://huggingface.co/papers/2612.27545",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T12:54:58.588Z",
-      "excerpt": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some diff",
-      "meta": {
-        "upvotes": 3
-      }
-    },
-    {
-      "id": "24e12215ee296451",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "url": "https://huggingface.co/papers/2612.29449",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T12:54:58.588Z",
-      "excerpt": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob",
-      "meta": {
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "073cb237a53c880f",
-      "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
-      "url": "https://huggingface.co/papers/2612.23820",
-      "sourceId": "hf-papers",
-      "sourceName": "HF Daily Papers",
-      "category": "papers",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "collectedAt": "2026-12-18T12:54:58.588Z",
-      "excerpt": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep h",
-      "meta": {
-        "upvotes": 1
-      }
-    },
-    {
       "id": "73dd2a7b8870ab58",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
@@ -1891,8 +2080,8 @@
       "publishedAt": "2026-12-17T22:11:16.921Z",
       "collectedAt": "2026-12-17T22:11:16.921Z",
       "meta": {
-        "likes": 2039,
-        "downloads": 20465
+        "likes": 2116,
+        "downloads": 24547
       }
     },
     {
@@ -1905,8 +2094,8 @@
       "publishedAt": "2026-12-17T22:11:16.921Z",
       "collectedAt": "2026-12-17T22:11:16.921Z",
       "meta": {
-        "likes": 757,
-        "downloads": 5548
+        "likes": 775,
+        "downloads": 6537
       }
     },
     {
@@ -2154,8 +2343,8 @@
       "publishedAt": "2026-12-17T13:17:43.797Z",
       "collectedAt": "2026-12-17T13:17:43.797Z",
       "meta": {
-        "likes": 434,
-        "downloads": 3570
+        "likes": 443,
+        "downloads": 3882
       }
     },
     {
@@ -2184,8 +2373,8 @@
       "publishedAt": "2026-12-17T05:59:31.599Z",
       "collectedAt": "2026-12-17T05:59:31.599Z",
       "meta": {
-        "likes": 588,
-        "downloads": 599064
+        "likes": 598,
+        "downloads": 708467
       }
     },
     {
@@ -2211,18 +2400,6 @@
       "collectedAt": "2026-12-17T05:59:31.599Z",
       "excerpt": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
       "author": "Lucas Ropek"
-    },
-    {
-      "id": "578819d0083c56ab",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "news",
-      "publishedAt": "2026-12-17T00:21:58.000Z",
-      "collectedAt": "2026-12-17T05:59:31.599Z",
-      "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "author": "Rebecca Bellan"
     },
     {
       "id": "3bf7f4bcfffbb288",
@@ -2267,18 +2444,6 @@
       "collectedAt": "2026-12-17T22:11:16.921Z"
     },
     {
-      "id": "0e555d8606ec1bbe",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "category": "news",
-      "publishedAt": "2026-12-16T22:01:11.000Z",
-      "collectedAt": "2026-12-17T05:59:31.599Z",
-      "excerpt": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "author": "Lucas Ropek"
-    },
-    {
       "id": "8a3b46f11c2212fb",
       "title": "fishaudio/realtime1-mini-thinker",
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
@@ -2288,8 +2453,8 @@
       "publishedAt": "2026-12-16T21:09:24.661Z",
       "collectedAt": "2026-12-16T21:09:24.661Z",
       "meta": {
-        "likes": 465,
-        "downloads": 2030
+        "likes": 474,
+        "downloads": 2222
       }
     },
     {
@@ -2302,8 +2467,8 @@
       "publishedAt": "2026-12-16T21:09:24.661Z",
       "collectedAt": "2026-12-16T21:09:24.661Z",
       "meta": {
-        "likes": 649,
-        "downloads": 265439
+        "likes": 680,
+        "downloads": 302373
       }
     },
     {
@@ -2505,8 +2670,8 @@
       "publishedAt": "2026-12-16T08:39:35.822Z",
       "collectedAt": "2026-12-16T08:39:35.822Z",
       "meta": {
-        "likes": 561,
-        "downloads": 1618145
+        "likes": 567,
+        "downloads": 1735781
       }
     },
     {
@@ -2519,8 +2684,8 @@
       "publishedAt": "2026-12-16T08:39:35.822Z",
       "collectedAt": "2026-12-16T08:39:35.822Z",
       "meta": {
-        "likes": 740,
-        "downloads": 7677
+        "likes": 755,
+        "downloads": 8501
       }
     },
     {
@@ -2533,8 +2698,8 @@
       "publishedAt": "2026-12-16T08:39:35.822Z",
       "collectedAt": "2026-12-16T08:39:35.822Z",
       "meta": {
-        "likes": 685,
-        "downloads": 534671
+        "likes": 678,
+        "downloads": 614641
       }
     },
     {
@@ -2705,30 +2870,6 @@
       "author": "Stevie Bonifield"
     },
     {
-      "id": "dd7b1108263f7069",
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "category": "news",
-      "publishedAt": "2026-12-15T16:30:00.000Z",
-      "collectedAt": "2026-12-16T08:39:35.822Z",
-      "excerpt": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database o",
-      "author": "Emma Roth"
-    },
-    {
-      "id": "ee0c297df332f2fd",
-      "title": "Public’s new trading platform is built around AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "category": "news",
-      "publishedAt": "2026-12-15T16:03:16.000Z",
-      "collectedAt": "2026-12-16T08:39:35.822Z",
-      "excerpt": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared",
-      "author": "Emma Roth"
-    },
-    {
       "id": "ba2aeecae33d96a7",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
@@ -2811,18 +2952,6 @@
         "starsToday": 1419,
         "language": "Python"
       }
-    },
-    {
-      "id": "650a8d19d1a514a3",
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "category": "news",
-      "publishedAt": "2026-12-15T12:00:00.000Z",
-      "collectedAt": "2026-12-15T14:02:00.024Z",
-      "excerpt": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Th",
-      "author": "Charles Pulliam-Moore"
     },
     {
       "id": "547eb3e54a832c10",
@@ -2951,8 +3080,8 @@
       "publishedAt": "2026-12-14T14:20:40.196Z",
       "collectedAt": "2026-12-14T14:20:40.196Z",
       "meta": {
-        "likes": 4361,
-        "downloads": 121760
+        "likes": 4464,
+        "downloads": 134345
       }
     },
     {
@@ -3064,22 +3193,6 @@
       }
     },
     {
-      "id": "9eb0b2fa15a14778",
-      "title": "AlexsJones/llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending",
-      "category": "opensource",
-      "publishedAt": "2026-12-13T21:49:00.092Z",
-      "collectedAt": "2026-12-13T21:49:00.092Z",
-      "excerpt": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "meta": {
-        "stars": 40577,
-        "starsToday": 553,
-        "language": "Rust"
-      }
-    },
-    {
       "id": "e899730d6ec9f114",
       "title": "SteelmanLabs/Dexter-1-0.8B",
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
@@ -3090,39 +3203,7 @@
       "collectedAt": "2026-12-13T04:35:16.609Z",
       "meta": {
         "likes": 713,
-        "downloads": 5021
-      }
-    },
-    {
-      "id": "315b1944e606573b",
-      "title": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending",
-      "category": "opensource",
-      "publishedAt": "2026-12-13T04:35:16.609Z",
-      "collectedAt": "2026-12-13T04:35:16.609Z",
-      "excerpt": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "meta": {
-        "stars": 39411,
-        "starsToday": 1090,
-        "language": "Go"
-      }
-    },
-    {
-      "id": "0876c9c2b39765c7",
-      "title": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending",
-      "category": "opensource",
-      "publishedAt": "2026-12-13T04:35:16.609Z",
-      "collectedAt": "2026-12-13T04:35:16.609Z",
-      "excerpt": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "meta": {
-        "stars": 15570,
-        "starsToday": 229,
-        "language": "TypeScript"
+        "downloads": 5267
       }
     },
     {
@@ -3135,8 +3216,8 @@
       "publishedAt": "2026-12-12T09:41:26.346Z",
       "collectedAt": "2026-12-12T09:41:26.346Z",
       "meta": {
-        "likes": 1289,
-        "downloads": 11706
+        "likes": 1298,
+        "downloads": 12592
       }
     },
     {
@@ -3149,54 +3230,6 @@
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "collectedAt": "2026-12-12T09:41:26.346Z",
       "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-    },
-    {
-      "id": "6426decba2ef7b96",
-      "title": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending",
-      "category": "opensource",
-      "publishedAt": "2026-12-11T15:17:01.981Z",
-      "collectedAt": "2026-12-11T15:17:01.981Z",
-      "excerpt": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "meta": {
-        "stars": 86947,
-        "starsToday": 835,
-        "language": "JavaScript"
-      }
-    },
-    {
-      "id": "dbd5adafc4073948",
-      "title": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending",
-      "category": "opensource",
-      "publishedAt": "2026-12-11T15:17:01.981Z",
-      "collectedAt": "2026-12-11T15:17:01.981Z",
-      "excerpt": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "meta": {
-        "stars": 211816,
-        "starsToday": 1323,
-        "language": "JavaScript"
-      }
-    },
-    {
-      "id": "63376e688091a5e2",
-      "title": "MervinPraison/PraisonAI",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "sourceId": "github-trending",
-      "sourceName": "GitHub Trending",
-      "category": "opensource",
-      "publishedAt": "2026-12-11T15:17:01.981Z",
-      "collectedAt": "2026-12-11T15:17:01.981Z",
-      "excerpt": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "meta": {
-        "stars": 10257,
-        "starsToday": 27,
-        "language": "Python"
-      }
     },
     {
       "id": "dd771960aa9cfc89",
@@ -3250,8 +3283,8 @@
       "publishedAt": "2026-12-10T22:56:23.543Z",
       "collectedAt": "2026-12-10T22:56:23.543Z",
       "meta": {
-        "likes": 1458,
-        "downloads": 492524
+        "likes": 1478,
+        "downloads": 509410
       }
     },
     {
@@ -3339,17 +3372,6 @@
       "collectedAt": "2026-12-10T22:56:23.543Z"
     },
     {
-      "id": "f21ee4ef23ad2b69",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "category": "news",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "collectedAt": "2026-12-10T22:56:23.543Z",
-      "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-    },
-    {
       "id": "349bca1a08ccae47",
       "title": "Phonon TTS now speaks 15 languages",
       "url": "https://huggingface.co/blog/phonon-15-languages",
@@ -3401,17 +3423,6 @@
       "collectedAt": "2026-12-10T03:13:33.376Z"
     },
     {
-      "id": "550e879ddd76b94f",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "category": "news",
-      "publishedAt": "2026-12-09T18:00:00.000Z",
-      "collectedAt": "2026-12-10T03:13:33.376Z",
-      "excerpt": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
-    },
-    {
       "id": "ea9365aaf40a5383",
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
       "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -3420,17 +3431,6 @@
       "category": "news",
       "publishedAt": "2026-12-09T17:04:49.000Z",
       "collectedAt": "2026-12-10T03:13:33.376Z"
-    },
-    {
-      "id": "cb517d005a384349",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "category": "news",
-      "publishedAt": "2026-12-09T16:00:00.000Z",
-      "collectedAt": "2026-12-10T03:13:33.376Z",
-      "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
     },
     {
       "id": "26005cd2c688a9cc",
@@ -3502,8 +3502,8 @@
       "publishedAt": "2026-12-06T20:37:56.680Z",
       "collectedAt": "2026-12-06T20:37:56.680Z",
       "meta": {
-        "likes": 2568,
-        "downloads": 6218214
+        "likes": 2582,
+        "downloads": 6395718
       }
     },
     {
@@ -3516,8 +3516,8 @@
       "publishedAt": "2026-12-05T01:01:45.257Z",
       "collectedAt": "2026-12-05T01:01:45.257Z",
       "meta": {
-        "likes": 4517,
-        "downloads": 15903735
+        "likes": 4570,
+        "downloads": 16469910
       }
     },
     {
@@ -3551,8 +3551,8 @@
       "publishedAt": "2026-12-04T13:27:41.745Z",
       "collectedAt": "2026-12-04T13:27:41.745Z",
       "meta": {
-        "likes": 10953,
-        "downloads": 439362
+        "likes": 11030,
+        "downloads": 455790
       }
     },
     {
@@ -3565,8 +3565,8 @@
       "publishedAt": "2026-12-04T13:27:41.745Z",
       "collectedAt": "2026-12-04T13:27:41.745Z",
       "meta": {
-        "likes": 4479,
-        "downloads": 38873202
+        "likes": 4499,
+        "downloads": 40032138
       }
     },
     {
@@ -3655,8 +3655,8 @@
       "publishedAt": "2026-11-29T03:24:41.453Z",
       "collectedAt": "2026-11-29T03:24:41.453Z",
       "meta": {
-        "likes": 16550,
-        "downloads": 3420061
+        "likes": 16597,
+        "downloads": 3497587
       }
     },
     {
@@ -3700,10 +3700,10 @@
       "name": "OpenAI",
       "category": "news",
       "ok": true,
-      "fetchedCount": 1481,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "fetchedCount": 1484,
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 30,
-      "newestPublishedAt": "2026-12-18T11:30:00.000Z",
+      "newestPublishedAt": "2026-12-21T14:00:00.000Z",
       "stale": false
     },
     {
@@ -3712,7 +3712,7 @@
       "category": "news",
       "ok": true,
       "fetchedCount": 29,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 9,
       "newestPublishedAt": "2026-12-18T00:00:00.000Z",
       "stale": false
@@ -3723,7 +3723,7 @@
       "category": "news",
       "ok": true,
       "fetchedCount": 100,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 14,
       "newestPublishedAt": "2026-12-16T20:03:38.000Z",
       "stale": false
@@ -3734,7 +3734,7 @@
       "category": "news",
       "ok": true,
       "fetchedCount": 10,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 5,
       "newestPublishedAt": "2026-12-18T20:00:47.000Z",
       "stale": false
@@ -3745,7 +3745,7 @@
       "category": "news",
       "ok": true,
       "fetchedCount": 100,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 30,
       "newestPublishedAt": "2026-12-18T05:00:13.000Z",
       "stale": false
@@ -3756,9 +3756,9 @@
       "category": "news",
       "ok": true,
       "fetchedCount": 20,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 30,
-      "newestPublishedAt": "2026-12-21T01:00:00.000Z",
+      "newestPublishedAt": "2026-12-21T14:52:36.000Z",
       "stale": false
     },
     {
@@ -3767,9 +3767,9 @@
       "category": "news",
       "ok": true,
       "fetchedCount": 10,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 30,
-      "newestPublishedAt": "2026-12-21T02:03:04.000Z",
+      "newestPublishedAt": "2026-12-21T15:00:00.000Z",
       "stale": false
     },
     {
@@ -3778,7 +3778,7 @@
       "category": "papers",
       "ok": true,
       "fetchedCount": 50,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 30,
       "newestPublishedAt": "2026-12-21T00:00:00.000Z",
       "stale": false
@@ -3788,10 +3788,10 @@
       "name": "GitHub Trending",
       "category": "opensource",
       "ok": true,
-      "fetchedCount": 13,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "fetchedCount": 16,
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 30,
-      "newestPublishedAt": "2026-12-20T21:42:21.438Z",
+      "newestPublishedAt": "2026-12-21T15:37:26.296Z",
       "stale": false
     },
     {
@@ -3800,7 +3800,7 @@
       "category": "opensource",
       "ok": true,
       "fetchedCount": 30,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 30,
       "newestPublishedAt": "2026-12-21T05:48:55.954Z",
       "stale": false
@@ -3811,9 +3811,9 @@
       "category": "korean",
       "ok": true,
       "fetchedCount": 20,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 30,
-      "newestPublishedAt": "2026-12-21T05:37:41.000Z",
+      "newestPublishedAt": "2026-12-21T14:46:37.000Z",
       "stale": false
     },
     {
@@ -3822,9 +3822,9 @@
       "category": "korean",
       "ok": true,
       "fetchedCount": 50,
-      "lastSuccessAt": "2026-12-21T05:48:55.954Z",
+      "lastSuccessAt": "2026-12-21T15:37:26.296Z",
       "keptCount": 30,
-      "newestPublishedAt": "2026-12-21T05:20:22.000Z",
+      "newestPublishedAt": "2026-12-21T09:36:38.000Z",
       "stale": false
     }
   ]
